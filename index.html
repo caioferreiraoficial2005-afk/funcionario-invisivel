@@ -64,17 +64,17 @@ nav a.in{font-family:'Archivo Black';font-size:14px;color:var(--ink);text-decora
 .case .tag{flex:none;background:var(--ink);color:#fff;border-radius:10px;padding:8px 12px;font-size:13px;font-weight:800}
 .fonte{text-align:center;font-size:12.5px;color:var(--mut);margin-top:16px}
 .agua{font-size:clamp(34px,4.6vw,60px);text-align:center;margin-top:70px}
-.fan{position:relative;height:560px;margin-top:40px}
-.fan .card{position:absolute;left:50%;top:20px;width:236px;height:420px;margin-left:-118px;border-radius:26px;overflow:hidden;background:#000;border:6px solid var(--ink);box-shadow:0 26px 60px rgba(20,17,16,.28)}
+.fan{position:relative;height:640px;margin-top:40px}
+.fan .card{position:absolute;left:50%;top:20px;width:280px;height:498px;margin-left:-140px;border-radius:26px;overflow:hidden;background:#000;border:6px solid var(--ink);box-shadow:0 26px 60px rgba(20,17,16,.28)}
 .fan .card video{width:100%;height:100%;object-fit:cover;display:block}
 .fan .card .lbl{position:absolute;left:10px;right:10px;bottom:10px;text-align:center;background:rgba(255,255,255,.94);color:var(--ink);border-radius:10px;padding:7px 8px;font-weight:800;font-size:12.5px}
 .fan .snd{position:absolute;right:10px;top:10px;width:38px;height:38px;border-radius:50%;background:rgba(255,255,255,.94);border:0;cursor:pointer;display:flex;align-items:center;justify-content:center}
-.fan .card[data-i="0"]{transform:translateX(-530px) translateY(40px) rotate(-7deg) scale(.9)}
-.fan .card[data-i="1"]{transform:translateX(-268px) translateY(12px) rotate(-3.5deg) scale(.96);z-index:2}
-.fan .card[data-i="2"]{transform:scale(1.1);z-index:3}
-.fan .card[data-i="3"]{transform:translateX(268px) translateY(12px) rotate(3.5deg) scale(.96);z-index:2}
-.fan .card[data-i="4"]{transform:translateX(530px) translateY(40px) rotate(7deg) scale(.9)}
-@media(min-width:861px) and (max-width:1240px){.fan{transform:scale(.78);height:470px;transform-origin:50% 0}}
+.fan .card[data-i="0"]{transform:translateX(-505px) translateY(46px) rotate(-7deg) scale(.84)}
+.fan .card[data-i="1"]{transform:translateX(-262px) translateY(14px) rotate(-3.5deg) scale(.95);z-index:2}
+.fan .card[data-i="2"]{transform:scale(1.06);z-index:3}
+.fan .card[data-i="3"]{transform:translateX(262px) translateY(14px) rotate(3.5deg) scale(.95);z-index:2}
+.fan .card[data-i="4"]{transform:translateX(505px) translateY(46px) rotate(7deg) scale(.84)}
+@media(min-width:861px) and (max-width:1300px){.fan{transform:scale(.76);height:520px;transform-origin:50% 0}}
 .fan-note{text-align:center;font-weight:700;color:var(--mut);font-size:15px}
 .path{position:relative;max-width:980px;margin:50px auto 0}
 .path svg{position:absolute;left:0;top:0;width:100%;height:100%;overflow:visible;pointer-events:none}
@@ -110,7 +110,7 @@ nav a.in{font-family:'Archivo Black';font-size:14px;color:var(--ink);text-decora
 @keyframes spin{to{transform:rotate(360deg)}}
 .file{display:flex;gap:14px;align-items:center;border:1px solid #e3dfd6;background:#fff;border-radius:14px;padding:10px;max-width:420px}
 .file .pv{width:96px;height:170px;border-radius:10px;overflow:hidden;background:#000;flex:none}
-.file .pv video{width:100%;height:100%;object-fit:cover;display:block}
+.file .pv img{width:100%;height:100%;object-fit:cover;display:block}
 .file b{font-size:15px;display:block}
 .file span{font-size:13px;color:#7a746a}
 .file .go{margin-top:10px;display:inline-block;font-size:13px;font-weight:700;background:#28251f;color:#fff;border-radius:8px;padding:6px 10px}
@@ -167,11 +167,11 @@ footer p+p{margin-top:6px}
 .ba .tag2{display:inline-block;font-family:'Archivo Black';font-size:15px;letter-spacing:.5px;padding:8px 14px;border-radius:10px;margin-bottom:16px}
 .ba .ruim .tag2{background:#ece5dd;color:var(--mut)}
 .ba .bom .tag2{background:var(--a);color:#fff}
-.ph{position:relative;width:250px;height:444px;border-radius:26px;overflow:hidden;background:#000;border:6px solid var(--ink);box-shadow:0 26px 60px rgba(20,17,16,.25);margin:0 auto}
-.ba .bom .ph{width:290px;height:515px}
-.ph video{width:100%;height:100%;object-fit:cover;display:block}
-.ph .snd{position:absolute;right:10px;top:10px;width:38px;height:38px;border-radius:50%;background:rgba(255,255,255,.94);border:0;cursor:pointer;display:flex;align-items:center;justify-content:center}
-.ba .ruim .ph{filter:saturate(.8)}
+.phn{position:relative;width:250px;height:444px;border-radius:26px;overflow:hidden;background:#000;border:6px solid var(--ink);box-shadow:0 26px 60px rgba(20,17,16,.25);margin:0 auto}
+.ba .bom .phn{width:290px;height:515px}
+.phn video{width:100%;height:100%;object-fit:cover;display:block}
+.phn .snd{position:absolute;right:10px;top:10px;width:38px;height:38px;border-radius:50%;background:rgba(255,255,255,.94);border:0;cursor:pointer;display:flex;align-items:center;justify-content:center}
+.ba .ruim .phn{filter:saturate(.8)}
 .ba ul{list-style:none;margin:16px auto 0;max-width:290px;text-align:left}
 .ba li{font-weight:700;font-size:15px;padding:5px 0 5px 28px;position:relative}
 .ba .ruim li:before{content:'✕';position:absolute;left:4px;color:var(--red);font-weight:900}
@@ -243,9 +243,9 @@ footer p+p{margin-top:6px}
  .file .pv{width:80px;height:142px}
  .ba{gap:26px}.ba .vs{display:none}
  .ba{flex-wrap:nowrap;gap:12px;align-items:flex-start}.ba .col{flex:1;min-width:0}
- .ph,.ba .bom .ph{width:100%;height:auto;aspect-ratio:9/16;border-width:4px;border-radius:18px}
+ .phn,.ba .bom .phn{width:100%;height:auto;aspect-ratio:9/16;border-width:4px;border-radius:18px}
  .ba .tag2{font-size:12px;padding:6px 9px}.ba li{font-size:13px;padding-left:20px}.ba ul{margin-top:12px}
- .ph .snd{width:30px;height:30px}
+ .phn .snd{width:30px;height:30px}
  .covers{grid-template-columns:1fr 1fr;gap:14px}
  .zipv{gap:14px}.zipf{width:160px;height:200px}.zipf b{font-size:27px}.arr{transform:rotate(90deg);width:80px}
  .zout{gap:6px}.zout img{width:74px;height:132px}
@@ -253,8 +253,9 @@ footer p+p{margin-top:6px}
  .zout{grid-template-columns:repeat(4,70px);gap:7px}.zout img,.zout video{width:70px;height:124px}
  .pack{grid-template-columns:1fr}.pack .pk.main{grid-template-columns:1fr;text-align:center}
  .fan{height:auto;display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin-top:30px}
- .fan .card,.fan .card[data-i]{position:relative;left:auto;top:auto;margin:0;width:calc(33.3% - 7px);height:auto;aspect-ratio:9/16;transform:none}
- .hero h1{font-size:54px}
+ .fan .card,.fan .card[data-i]{position:relative;left:auto;top:auto;margin:0;width:calc(50% - 6px);height:auto;aspect-ratio:9/16;transform:none;border-width:4px;border-radius:20px}
+ .fan{gap:12px}
+ .hero h1{font-size:46px}
  .app{min-height:770px}
  .file .pv{width:70px;height:124px}
  .tool{font-size:13px;padding:8px 10px}
@@ -282,8 +283,22 @@ footer p+p{margin-top:6px}
 <header class="hero">
  <div class="w">
   <span class="kick rv">Vídeos animados em 3D com IA</span>
-  <h1 class="rv">Quer fazer vídeos <span class="ac">assim?</span></h1>
-  <p class="sub rv">Sem editar. Sem aparecer. Sem saber animar.</p>
+  <h1 class="rv">Canal dark com vídeos 3D. <span class="ac">Sem editar nada.</span></h1>
+  <p class="sub rv">Assista 1 minuto e entenda como funciona.</p>
+  <div class="vsl rv">
+   <video id="vslv" src="assets/vsl.mp4" poster="assets/vsl-capa.jpg" playsinline preload="metadata"></video>
+   <button class="play" id="play" aria-label="Assistir"><i></i>ASSISTIR COM SOM · 1 MIN</button>
+  </div>
+  <div class="cta rv"><a class="btn" href="https://pay.cakto.com.br/i2tjv9j_1392625">QUERO FAZER VÍDEOS ASSIM →</a></div>
+  <p class="small rv">12x de R$ 10,02 · ou R$ 97 no Pix · 7 dias de garantia</p>
+ </div>
+</header>
+
+<section style="padding-top:40px">
+ <div class="w">
+  <span class="kick rv">Feitos 100% pelo Claude</span>
+  <h2 class="rv">Quer fazer vídeos <span class="ac">assim?</span></h2>
+  <p class="sub2 rv">Sem editar. Sem aparecer. Sem saber animar.</p>
   <div class="rv"><div class="fan" id="fan">
    <div class="card" data-i="0"><video src="assets/ex5.mp4" muted loop playsinline preload="auto"></video><button class="snd" aria-label="Ligar o som"></button><span class="lbl">Os discípulos</span></div>
    <div class="card" data-i="1"><video src="assets/ex2.mp4" muted loop playsinline preload="auto"></video><button class="snd" aria-label="Ligar o som"></button><span class="lbl">Davi e as 5 pedras</span></div>
@@ -292,10 +307,9 @@ footer p+p{margin-top:6px}
    <div class="card" data-i="4"><video src="assets/ex4.mp4" muted loop playsinline preload="auto"></video><button class="snd" aria-label="Ligar o som"></button><span class="lbl">Por que o céu é azul?</span></div>
   </div></div>
   <p class="fan-note rv">Roteiro, voz, animação 3D e legenda: tudo saiu de um pedido.</p>
-  <div class="cta rv"><a class="btn" href="https://pay.cakto.com.br/i2tjv9j_1392625">QUERO FAZER VÍDEOS ASSIM →</a></div>
-  <p class="small rv">12x de R$ 10,02 · ou R$ 97 no Pix · 7 dias de garantia</p>
+  <div class="rv" style="text-align:center;margin-top:30px"><a class="btn" href="https://pay.cakto.com.br/i2tjv9j_1392625">QUERO FAZER VÍDEOS ASSIM →</a></div>
  </div>
-</header>
+</section>
 
 <section style="padding-top:40px">
  <div class="w">
@@ -357,7 +371,7 @@ footer p+p{margin-top:6px}
       <div class="tool"><span class="sp"></span>Animando as cenas em 3D</div>
       <div class="tool"><span class="sp"></span>Legenda e trilha</div>
      </div>
-     <div class="file" id="file"><div class="pv"><video id="fv" src="assets/ex4.mp4" muted loop playsinline preload="auto"></video></div><div><b>ceu-azul.mp4</b><span>Vídeo · 30 s · 1080×1920</span><br><span class="go">Pronto pra postar</span></div></div>
+     <div class="file" id="file"><div class="pv"><img src="assets/capa-ceu.jpg" alt=""></div><div><b>ceu-azul.mp4</b><span>Vídeo · 30 s · 1080×1920</span><br><span class="go">Pronto pra postar</span></div></div>
     </div>
     <div class="inp"><div class="tx ph" id="tx">Responder ao Claude...</div><div class="send" id="snd">↑</div></div>
    </div>
@@ -373,13 +387,13 @@ footer p+p{margin-top:6px}
   <div class="ba">
    <div class="col ruim rv">
     <span class="tag2">SEM A MÁQUINA</span>
-    <div class="ph"><video id="vAntes" src="assets/antes.mp4" muted loop playsinline preload="metadata"></video><button class="snd" aria-label="Ligar o som"></button></div>
+    <div class="phn"><video id="vAntes" src="assets/antes.mp4" muted loop playsinline preload="metadata"></video><button class="snd" aria-label="Ligar o som"></button></div>
     <ul><li>Imagem parada</li><li>Voz de robô</li><li>Ninguém assiste até o fim</li></ul>
    </div>
    <div class="vs rv">VS</div>
    <div class="col bom rv">
     <span class="tag2">COM A MÁQUINA</span>
-    <div class="ph"><video id="vDepois" src="assets/depois.mp4" muted loop playsinline preload="metadata"></video><button class="snd" aria-label="Ligar o som"></button></div>
+    <div class="phn"><video id="vDepois" src="assets/depois.mp4" muted loop playsinline preload="metadata"></video><button class="snd" aria-label="Ligar o som"></button></div>
     <ul><li>Animação 3D com câmera viva</li><li>Voz que prende + legenda</li><li>Capa pronta</li></ul>
    </div>
   </div>
@@ -397,20 +411,6 @@ footer p+p{margin-top:6px}
    <img class="rv" src="assets/capa-ceu.jpg" alt="Capa: Por que o céu é azul?">
   </div>
   <p class="sub2 rv">Ela escolhe o melhor quadro do vídeo e escreve o título que dá clique.</p>
- </div>
-</section>
-
-<section style="padding-top:20px">
- <div class="w">
-  <span class="kick rv">Em 1 minuto</span>
-  <h2 class="rv">Veja como <span class="ac">funciona</span></h2>
-  <div style="margin-top:40px">
-  <div class="vsl rv">
-   <video id="vslv" src="assets/vsl.mp4" poster="assets/vsl-capa.jpg" playsinline preload="metadata"></video>
-   <button class="play" id="play" aria-label="Assistir"><i></i>ASSISTIR COM SOM · 1 MIN</button>
-  </div>
-  </div>
-  <div class="rv" style="text-align:center;margin-top:32px"><a class="btn" href="https://pay.cakto.com.br/i2tjv9j_1392625">QUERO FAZER VÍDEOS ASSIM →</a></div>
  </div>
 </section>
 
@@ -537,17 +537,18 @@ ouv.addEventListener('click',ouvirDif);
 let jaTocou=false;
 new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting&&mexeu&&!jaTocou){jaTocou=true;ouvirDif();}}),{threshold:.55}).observe(document.querySelector('.ba'));
 function drawPath(){const box=document.getElementById('path'),r0=box.getBoundingClientRect();
- const pts=[...box.querySelectorAll('.ps .n')].map(n=>{const r=n.getBoundingClientRect();return [r.left-r0.left+r.width/2,r.top-r0.top+r.height/2];});
+ const pts=[...box.querySelectorAll('.ps .n')].map(n=>{const p=n.parentElement;return [p.offsetLeft+n.offsetLeft+n.offsetWidth/2,p.offsetTop+n.offsetTop+n.offsetHeight/2];});
  let d=`M ${pts[0][0]} ${pts[0][1]}`;
- for(let i=1;i<pts.length;i++){const [x0,y0]=pts[i-1],[x1,y1]=pts[i];const v=Math.min(78,(y1-y0)*.3),a=y0+v,b=y1-v,m=(a+b)/2;d+=` L ${x0} ${a} C ${x0} ${m}, ${x1} ${m}, ${x1} ${b} L ${x1} ${y1}`;}
- const svg=document.getElementById('psvg');svg.setAttribute('viewBox',`0 0 ${r0.width} ${r0.height}`);
+ if(innerWidth<=860){d+=` L ${pts[0][0]} ${pts[pts.length-1][1]}`;}
+ else for(let i=1;i<pts.length;i++){const [x0,y0]=pts[i-1],[x1,y1]=pts[i];const v=Math.min(78,(y1-y0)*.3),a=y0+v,b=y1-v,m=(a+b)/2;d+=` L ${x0} ${a} C ${x0} ${m}, ${x1} ${m}, ${x1} ${b} L ${x1} ${y1}`;}
+ const svg=document.getElementById('psvg');svg.setAttribute('viewBox',`0 0 ${box.offsetWidth} ${box.offsetHeight}`);
  document.getElementById('pbg').setAttribute('d',d);const fg=document.getElementById('pfg');fg.setAttribute('d',d);
  const L=fg.getTotalLength();fg.style.strokeDasharray=L;fg.style.strokeDashoffset=L;}
 drawPath();
 
 const PEDIDO='Faz um vídeo 3D de 30 segundos pro canal: por que o céu é azul?';
 const RESP='Fechado! Vou montar agora, no padrão do Mundo Curioso.';
-const tx=document.getElementById('tx'),snd=document.getElementById('snd'),mu=document.getElementById('mu'),ma=document.getElementById('ma'),tools=[...document.querySelectorAll('.tool')],file=document.getElementById('file'),fv=document.getElementById('fv');
+const tx=document.getElementById('tx'),snd=document.getElementById('snd'),mu=document.getElementById('mu'),ma=document.getElementById('ma'),tools=[...document.querySelectorAll('.tool')],file=document.getElementById('file');
 
 if(window.gsap&&window.ScrollTrigger){
  gsap.registerPlugin(ScrollTrigger);
@@ -559,9 +560,10 @@ if(window.gsap&&window.ScrollTrigger){
  gsap.utils.toArray('.dor .l').forEach(el=>gsap.fromTo(el,{opacity:0,y:40},{opacity:1,y:0,duration:.8,ease:'power3.out',scrollTrigger:{trigger:el,start:'top 84%'}}));
  gsap.from('#fan .card video',{opacity:0,duration:.6,stagger:.1,scrollTrigger:{trigger:'#fan',start:'top 80%'}});
  gsap.to('#pfg',{strokeDashoffset:0,ease:'none',scrollTrigger:{trigger:'#path',start:'top 70%',end:'bottom 60%',scrub:true}});
- gsap.utils.toArray('.ps').forEach(s=>gsap.fromTo(s,{opacity:0,x:s.classList.contains('l')?-80:80},{opacity:1,x:0,duration:.9,ease:'power3.out',scrollTrigger:{trigger:s,start:'top 72%',onEnter:()=>s.classList.add('on'),onLeaveBack:()=>s.classList.remove('on')}}));
- addEventListener('resize',()=>{drawPath();ScrollTrigger.refresh();});
- if(document.fonts)document.fonts.ready.then(()=>{gsap.set('.ps',{x:0});drawPath();gsap.utils.toArray('.ps').forEach(s=>{if(!s.classList.contains('on'))gsap.set(s,{x:s.classList.contains('l')?-80:80});});ScrollTrigger.refresh();});
+ const MOB=innerWidth<=860;gsap.utils.toArray('.ps').forEach(s=>gsap.fromTo(s,MOB?{opacity:0,y:30}:{opacity:0,x:s.classList.contains('l')?-80:80},{opacity:1,x:0,y:0,duration:.9,ease:'power3.out',scrollTrigger:{trigger:s,start:'top 72%',onEnter:()=>s.classList.add('on'),onLeaveBack:()=>s.classList.remove('on')}}));
+ let rw=innerWidth;addEventListener('resize',()=>{if(innerWidth===rw)return;rw=innerWidth;drawPath();ScrollTrigger.refresh();});
+ if(document.fonts)document.fonts.ready.then(()=>{drawPath();ScrollTrigger.refresh();});
+ addEventListener('load',()=>{drawPath();ScrollTrigger.refresh();});
  function reset(){tx.textContent='Responder ao Claude...';tx.classList.add('ph');snd.classList.remove('on');gsap.set([mu,file],{autoAlpha:0,y:10});mu.textContent='';ma.textContent='';tools.forEach(t=>{t.classList.remove('ok');gsap.set(t,{autoAlpha:0,y:8});});}
  reset();
  const tl=gsap.timeline({paused:true,repeat:-1,repeatDelay:2.5});const o={n:0},r={n:0};
@@ -571,7 +573,7 @@ if(window.gsap&&window.ScrollTrigger){
   .to(mu,{autoAlpha:1,y:0,duration:.35})
   .to(r,{n:RESP.length,duration:1.1,ease:'none',onUpdate:()=>{ma.textContent=RESP.slice(0,Math.round(r.n));}},'+=0.4');
  tools.forEach(t=>{tl.to(t,{autoAlpha:1,y:0,duration:.3}).call(()=>t.classList.add('ok'),null,'+=0.9');});
- tl.call(()=>{fv.currentTime=0;fv.play().catch(()=>{});}).to(file,{autoAlpha:1,y:0,duration:.45,ease:'back.out(1.6)'}).to({},{duration:5});
+ tl.to(file,{autoAlpha:1,y:0,duration:.45,ease:'back.out(1.6)'}).to({},{duration:5});
  ScrollTrigger.create({trigger:'#app',start:'top 70%',end:'bottom 20%',onEnter:()=>tl.play(),onLeave:()=>tl.pause(),onEnterBack:()=>tl.play(),onLeaveBack:()=>tl.pause()});
 }else{document.documentElement.classList.remove('js');}
 </script>

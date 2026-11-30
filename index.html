@@ -210,6 +210,11 @@ footer p+p{margin-top:6px}
 .pk.main .ic{font-size:72px;text-align:center}
 .pk.main h3{font-size:40px}
 .pk .bd{display:inline-block;background:var(--a);color:#fff;font-family:'Archivo Black';font-size:12px;letter-spacing:.6px;border-radius:8px;padding:4px 9px}
+.ouvir{display:inline-flex;align-items:center;gap:10px;margin-top:26px;border:3px solid var(--ink);background:#fff;color:var(--ink);font-family:'Archivo Black';font-size:16px;letter-spacing:.5px;padding:13px 22px;border-radius:999px;cursor:pointer;box-shadow:0 10px 24px rgba(20,17,16,.12);animation:pulse2 1.8s infinite}
+.ouvir.on{background:var(--a);border-color:var(--a);color:#fff;animation:none}
+.ouvir .oi{display:inline-flex}
+@keyframes pulse2{0%,100%{transform:scale(1)}50%{transform:scale(1.04)}}
+.conv{overflow:hidden}
 .sticky{display:none}
 .js .rv{opacity:0;transform:translateY(34px)}
 @media(max-width:860px){
@@ -237,13 +242,22 @@ footer p+p{margin-top:6px}
  .conv{padding:18px}
  .file .pv{width:80px;height:142px}
  .ba{gap:26px}.ba .vs{display:none}
- .ph{width:200px;height:356px}.ba .bom .ph{width:230px;height:409px}
+ .ba{flex-wrap:nowrap;gap:12px;align-items:flex-start}.ba .col{flex:1;min-width:0}
+ .ph,.ba .bom .ph{width:100%;height:auto;aspect-ratio:9/16;border-width:4px;border-radius:18px}
+ .ba .tag2{font-size:12px;padding:6px 9px}.ba li{font-size:13px;padding-left:20px}.ba ul{margin-top:12px}
+ .ph .snd{width:30px;height:30px}
  .covers{grid-template-columns:1fr 1fr;gap:14px}
  .zipv{gap:14px}.zipf{width:160px;height:200px}.zipf b{font-size:27px}.arr{transform:rotate(90deg);width:80px}
  .zout{gap:6px}.zout img{width:74px;height:132px}
  .btn{font-size:19px;padding:16px 20px}
  .zout{grid-template-columns:repeat(4,70px);gap:7px}.zout img,.zout video{width:70px;height:124px}
  .pack{grid-template-columns:1fr}.pack .pk.main{grid-template-columns:1fr;text-align:center}
+ .fan{height:auto;display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin-top:30px}
+ .fan .card,.fan .card[data-i]{position:relative;left:auto;top:auto;margin:0;width:calc(33.3% - 7px);height:auto;aspect-ratio:9/16;transform:none}
+ .hero h1{font-size:54px}
+ .app{min-height:770px}
+ .file .pv{width:70px;height:124px}
+ .tool{font-size:13px;padding:8px 10px}
  .gar{flex-direction:column;text-align:center}
  .bar .ytn{display:none}
  .sticky{display:block;position:fixed;left:12px;right:12px;bottom:12px;z-index:30;transform:translateY(140%);transition:transform .3s}
@@ -258,66 +272,18 @@ footer p+p{margin-top:6px}
 <div class="bar">
  <span>PREÇO DE LANÇAMENTO acaba em</span>
  <span class="t"><b data-t="d">0</b>d <b data-t="h">00</b>h <b data-t="m">00</b>m <b data-t="s">00</b>s</span>
- <span class="ytn">· <a href="https://pay.cakto.com.br/i2tjv9j_1392625">Garantir por R$ 97</a></span>
+ <span class="ytn">· <a href="https://pay.cakto.com.br/i2tjv9j_1392625">Garantir por 12x de R$ 10,02</a></span>
 </div>
 
-<nav><div class="logo">O FUNCIONÁRIO <span class="ac">INVISÍVEL</span></div><a class="in" href="https://pay.cakto.com.br/i2tjv9j_1392625">QUERO A MÁQUINA →</a></nav>
+<nav><div class="logo">O FUNCIONÁRIO <span class="ac">INVISÍVEL</span></div><a class="in" href="https://pay.cakto.com.br/i2tjv9j_1392625">QUERO FAZER ASSIM →</a></nav>
+
 
 
 <header class="hero">
  <div class="w">
-  <span class="kick rv">A máquina de vídeos animados com IA</span>
-  <h1 class="rv">Vídeos animados em 3D <span class="ac">sem editar nada.</span></h1>
-  <p class="sub rv">Você pede. A máquina entrega o vídeo pronto: roteiro, voz, animação, legenda e capa.</p>
-  <div class="vsl rv">
-   <video id="vslv" src="assets/vsl.mp4" poster="assets/vsl-capa.jpg" playsinline preload="metadata"></video>
-   <button class="play" id="play" aria-label="Assistir"><i></i>ASSISTIR COM SOM · 1 MIN</button>
-  </div>
-  <div class="cta rv"><a class="btn" href="https://pay.cakto.com.br/i2tjv9j_1392625">QUERO A MÁQUINA →</a></div>
-  <p class="small rv">12x de R$ 10,02 · ou R$ 97 no Pix · 7 dias de garantia</p>
-  <div class="nums">
-   <div class="rv"><b class="ac"><i data-count="1">1</i></b><span>pedido = 1 vídeo pronto</span></div>
-   <div class="rv"><b><i data-count="0">0</i></b><span>editor de vídeo</span></div>
-   <div class="rv"><b class="ac">3D</b><span>animado, vertical, 1080×1920</span></div>
-   <div class="rv"><b>+ CAPA</b><span>pronta pra postar</span></div>
-  </div>
- </div>
-</header>
-
-<section class="dor">
- <div class="w lines">
-  <p class="l"><s>Nicho que não paga.</s></p>
-  <p class="l"><s>Vídeo que ninguém assiste.</s></p>
-  <p class="l"><s>Noite perdida no CapCut.</s></p>
-  <p class="l"><s>12 views.</s></p>
-  <p class="l f">Ninguém te mostrou <span class="ac">o caminho.</span></p>
- </div>
-</section>
-
-<section>
- <div class="w">
-  <span class="kick rv">Sem a máquina × com a máquina</span>
-  <h2 class="rv">Mesmo pedido. <span class="ac">Outro nível.</span></h2>
-  <div class="ba">
-   <div class="col ruim rv">
-    <span class="tag2">SEM A MÁQUINA</span>
-    <div class="ph"><video src="assets/antes.mp4" muted loop playsinline preload="metadata"></video><button class="snd" aria-label="Ligar o som"></button></div>
-    <ul><li>Imagem parada</li><li>Voz de robô</li><li>Ninguém assiste até o fim</li></ul>
-   </div>
-   <div class="vs rv">VS</div>
-   <div class="col bom rv">
-    <span class="tag2">COM A MÁQUINA</span>
-    <div class="ph"><video src="assets/depois.mp4" muted loop playsinline preload="metadata"></video><button class="snd" aria-label="Ligar o som"></button></div>
-    <ul><li>Animação 3D com câmera viva</li><li>Voz que prende + legenda</li><li>Capa pronta</li></ul>
-   </div>
-  </div>
- </div>
-</section>
-
-<section style="padding-top:20px">
- <div class="w">
-  <span class="kick rv">Feitos 100% pelo Claude</span>
-  <h2 class="rv">Ninguém <span class="ac">editou</span> esses vídeos</h2>
+  <span class="kick rv">Vídeos animados em 3D com IA</span>
+  <h1 class="rv">Quer fazer vídeos <span class="ac">assim?</span></h1>
+  <p class="sub rv">Sem editar. Sem aparecer. Sem saber animar.</p>
   <div class="rv"><div class="fan" id="fan">
    <div class="card" data-i="0"><video src="assets/ex5.mp4" muted loop playsinline preload="auto"></video><button class="snd" aria-label="Ligar o som"></button><span class="lbl">Os discípulos</span></div>
    <div class="card" data-i="1"><video src="assets/ex2.mp4" muted loop playsinline preload="auto"></video><button class="snd" aria-label="Ligar o som"></button><span class="lbl">Davi e as 5 pedras</span></div>
@@ -326,40 +292,41 @@ footer p+p{margin-top:6px}
    <div class="card" data-i="4"><video src="assets/ex4.mp4" muted loop playsinline preload="auto"></video><button class="snd" aria-label="Ligar o som"></button><span class="lbl">Por que o céu é azul?</span></div>
   </div></div>
   <p class="fan-note rv">Roteiro, voz, animação 3D e legenda: tudo saiu de um pedido.</p>
+  <div class="cta rv"><a class="btn" href="https://pay.cakto.com.br/i2tjv9j_1392625">QUERO FAZER VÍDEOS ASSIM →</a></div>
+  <p class="small rv">12x de R$ 10,02 · ou R$ 97 no Pix · 7 dias de garantia</p>
  </div>
-</section>
+</header>
 
-<section style="padding-top:20px">
+<section style="padding-top:40px">
  <div class="w">
-  <span class="kick rv">A máquina faz a capa também</span>
-  <h2 class="rv">Capas que fazem <span class="ac">parar de rolar</span></h2>
-  <div class="covers">
-   <img class="rv" src="assets/capa-pedro.jpg" alt="Capa: Ele andou sobre as águas">
-   <img class="rv" src="assets/capa-davi.jpg" alt="Capa: Por que Davi pegou 5 pedras?">
-   <img class="rv" src="assets/capa-disc.jpg" alt="Capa: Os discípulos eram adolescentes?">
-   <img class="rv" src="assets/capa-ceu.jpg" alt="Capa: Por que o céu é azul?">
+  <span class="kick rv">Prova real</span>
+  <h2 class="rv">A onda tá acontecendo <span class="ac">agora.</span></h2>
+  <div class="cases">
+   <div class="case rv">
+    <div class="imgs"><img src="assets/p-unr-yt.jpg" alt="Canal Unraveling the Scriptures"><img src="assets/p-unr-vidiq.jpg" alt="Estatísticas no vidIQ"></div>
+    <div class="bt"><div><div class="v">~US$ 17 MIL/MÊS</div><div class="d">Canal bíblico do Brasil no <span class="ytr">YouTube</span> · feito com IA</div></div><span class="tag">873 mil inscritos</span></div>
+   </div>
+   <div class="case rv">
+    <div class="imgs"><img src="assets/p-zack-yt.jpg" alt="Canal Zack D. Films"><img src="assets/p-zack-vidiq.jpg" alt="Estatísticas no vidIQ"></div>
+    <div class="bt"><div><div class="v">~US$ 85 MIL/MÊS</div><div class="d">Vídeos 3D de 30 s no <span class="ytr">YouTube</span> · sem rosto</div></div><span class="tag">29,9 mi inscritos</span></div>
+   </div>
   </div>
-  <p class="sub2 rv">Ela escolhe o melhor quadro do vídeo e escreve o título que dá clique.</p>
+  <p class="fonte rv">*Receita estimada de anúncios pelo vidIQ em 30/11/2026. Estimativa pública, não é ganho declarado pelos canais nem promessa de resultado.</p>
+  <h2 class="agua rv">Quem chega primeiro <span class="ac">bebe água limpa.</span></h2>
  </div>
 </section>
 
 <section id="pacote">
  <div class="w">
-  <span class="kick rv">O que você recebe</span>
-  <h2 class="rv">Não é só curso. <span class="ac">É a máquina.</span></h2>
+  <span class="kick rv">Como esses vídeos são feitos</span>
+  <h2 class="rv">Quem faz esses vídeos <span class="ac">é uma skill.</span></h2>
+  <p class="sub2 rv">A gente desenvolveu e usa no nosso canal. Você instala no Claude uma vez. Depois é só pedir.</p>
   <div class="zipv rv">
    <div class="zipf"><span class="zt">.ZIP</span><b>Funcionário<br><span class="ac">Invisível</span></b><span class="zs">a máquina</span></div>
    <svg class="arr" viewBox="0 0 120 40" width="120" height="40"><path d="M4 20 C 40 4, 76 36, 108 20" fill="none" stroke="#D97757" stroke-width="5" stroke-linecap="round"/><path d="M96 9 L110 20 L96 31" fill="none" stroke="#D97757" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/></svg>
    <div class="zout"><img src="assets/capa-pedro.jpg" alt=""><img src="assets/capa-davi.jpg" alt=""><img src="assets/capa-disc.jpg" alt=""><img src="assets/capa-ceu.jpg" alt=""></div>
   </div>
   <div class="chips rv"><span>Roteiro</span><span>Voz</span><span>Animação 3D</span><span>Câmera</span><span>Legenda</span><span>Trilha</span><span>Capa</span></div>
-  <div class="pack">
-   <div class="pk main rv"><div class="ic">01</div><div><span class="bd">O CORAÇÃO DO PACOTE</span><h3>A máquina de vídeos</h3><p>Você instala uma vez no Claude. Depois é só pedir: "faz um vídeo sobre…". Ela escreve, anima em 3D, legenda, coloca a trilha e entrega o vídeo pronto.</p></div></div>
-   <div class="pk rv"><div class="ic">02</div><h3>Gerador de <span class="ac">capas</span></h3><p>Capa chamativa em cada vídeo, sem abrir o Canva.</p></div>
-   <div class="pk rv"><div class="ic">03</div><h3>Canal com <span class="ac">cara própria</span></h3><p>Seus personagens, suas cores. Seu canal não fica igual ao de ninguém.</p></div>
-   <div class="pk rv"><div class="ic">04</div><h3>23 aulas <span class="ac">curtas</span></h3><p>Instalar, achar o nicho, modelar a gringa, postar e monetizar.</p></div>
-  </div>
-  <div class="rv" style="text-align:center;margin-top:34px"><a class="btn" href="https://pay.cakto.com.br/i2tjv9j_1392625">QUERO A MÁQUINA + AS AULAS →</a></div>
  </div>
 </section>
 
@@ -398,35 +365,65 @@ footer p+p{margin-top:6px}
  </div>
 </section>
 
-<section style="padding-top:40px">
+<section>
  <div class="w">
-  <span class="kick rv">Prova real</span>
-  <h2 class="rv">A onda tá acontecendo <span class="ac">agora.</span></h2>
-  <div class="cases">
-   <div class="case rv">
-    <div class="imgs"><img src="assets/p-unr-yt.jpg" alt="Canal Unraveling the Scriptures"><img src="assets/p-unr-vidiq.jpg" alt="Estatísticas no vidIQ"></div>
-    <div class="bt"><div><div class="v">~US$ 17 MIL/MÊS</div><div class="d">Canal bíblico do Brasil no <span class="ytr">YouTube</span> · feito com IA</div></div><span class="tag">873 mil inscritos</span></div>
+  <span class="kick rv">Sem a máquina × com a máquina</span>
+  <h2 class="rv">Mesmo pedido. <span class="ac">Outro nível.</span></h2>
+  <div style="text-align:center"><button class="ouvir rv" id="ouvir"><span class="oi"></span>OUVIR A DIFERENÇA</button></div>
+  <div class="ba">
+   <div class="col ruim rv">
+    <span class="tag2">SEM A MÁQUINA</span>
+    <div class="ph"><video id="vAntes" src="assets/antes.mp4" muted loop playsinline preload="metadata"></video><button class="snd" aria-label="Ligar o som"></button></div>
+    <ul><li>Imagem parada</li><li>Voz de robô</li><li>Ninguém assiste até o fim</li></ul>
    </div>
-   <div class="case rv">
-    <div class="imgs"><img src="assets/p-zack-yt.jpg" alt="Canal Zack D. Films"><img src="assets/p-zack-vidiq.jpg" alt="Estatísticas no vidIQ"></div>
-    <div class="bt"><div><div class="v">~US$ 85 MIL/MÊS</div><div class="d">Vídeos 3D de 30 s no <span class="ytr">YouTube</span> · sem rosto</div></div><span class="tag">29,9 mi inscritos</span></div>
+   <div class="vs rv">VS</div>
+   <div class="col bom rv">
+    <span class="tag2">COM A MÁQUINA</span>
+    <div class="ph"><video id="vDepois" src="assets/depois.mp4" muted loop playsinline preload="metadata"></video><button class="snd" aria-label="Ligar o som"></button></div>
+    <ul><li>Animação 3D com câmera viva</li><li>Voz que prende + legenda</li><li>Capa pronta</li></ul>
    </div>
   </div>
-  <p class="fonte rv">*Receita estimada de anúncios pelo vidIQ em 30/11/2026. Estimativa pública, não é ganho declarado pelos canais nem promessa de resultado.</p>
-  <h2 class="agua rv">Quem chega primeiro <span class="ac">bebe água limpa.</span></h2>
+ </div>
+</section>
+
+<section style="padding-top:20px">
+ <div class="w">
+  <span class="kick rv">A máquina faz a capa também</span>
+  <h2 class="rv">Capas que fazem <span class="ac">parar de rolar</span></h2>
+  <div class="covers">
+   <img class="rv" src="assets/capa-pedro.jpg" alt="Capa: Ele andou sobre as águas">
+   <img class="rv" src="assets/capa-davi.jpg" alt="Capa: Por que Davi pegou 5 pedras?">
+   <img class="rv" src="assets/capa-disc.jpg" alt="Capa: Os discípulos eram adolescentes?">
+   <img class="rv" src="assets/capa-ceu.jpg" alt="Capa: Por que o céu é azul?">
+  </div>
+  <p class="sub2 rv">Ela escolhe o melhor quadro do vídeo e escreve o título que dá clique.</p>
+ </div>
+</section>
+
+<section style="padding-top:20px">
+ <div class="w">
+  <span class="kick rv">Em 1 minuto</span>
+  <h2 class="rv">Veja como <span class="ac">funciona</span></h2>
+  <div style="margin-top:40px">
+  <div class="vsl rv">
+   <video id="vslv" src="assets/vsl.mp4" poster="assets/vsl-capa.jpg" playsinline preload="metadata"></video>
+   <button class="play" id="play" aria-label="Assistir"><i></i>ASSISTIR COM SOM · 1 MIN</button>
+  </div>
+  </div>
+  <div class="rv" style="text-align:center;margin-top:32px"><a class="btn" href="https://pay.cakto.com.br/i2tjv9j_1392625">QUERO FAZER VÍDEOS ASSIM →</a></div>
  </div>
 </section>
 
 <section>
  <div class="w">
-  <span class="kick rv">E mais: o caminho até o dinheiro</span>
-  <h2 class="rv">Do absoluto zero <span class="ac">ao canal monetizado</span></h2>
+  <span class="kick rv">Além da skill</span>
+  <h2 class="rv">E a gente te ensina <span class="ac">o resto</span></h2>
   <div class="path" id="path">
    <svg id="psvg"><path class="bg" id="pbg"/><path class="fg" id="pfg"/></svg>
-   <div class="ps r"><div class="n">1</div><div><h3>Nicho <span class="ac">vencedor</span></h3><p>O assunto que já paga em dólar.</p></div></div>
-   <div class="ps l"><div class="n">2</div><div><h3>Modelar <span class="ac">a gringa</span></h3><p>O formato que viraliza, sem strike.</p></div></div>
-   <div class="ps r"><div class="n">3</div><div><h3>Vídeo <span class="ac">dopaminérgico</span></h3><p>Gancho de 2 s. Retenção até o fim.</p></div></div>
-   <div class="ps l"><div class="n">4</div><div><h3>Monetização <span class="ac">ativada</span></h3><p><span class="ytr">YouTube</span> e TikTok pagando.</p></div></div>
+   <div class="ps r"><div class="n">1</div><div><h3>Criar o <span class="ac">canal</span></h3><p>O nicho que paga e a cara do seu canal.</p></div></div>
+   <div class="ps l"><div class="n">2</div><div><h3>Modelar <span class="ac">a gringa</span></h3><p>O formato que já viraliza lá fora.</p></div></div>
+   <div class="ps r"><div class="n">3</div><div><h3><span class="ac">Viralizar</span></h3><p>Gancho de 2 s e retenção até o fim.</p></div></div>
+   <div class="ps l"><div class="n">4</div><div><h3><span class="ac">Monetizar</span></h3><p><span class="ytr">YouTube</span> e TikTok pagando.</p></div></div>
   </div>
  </div>
 </section>
@@ -444,21 +441,21 @@ footer p+p{margin-top:6px}
 <section id="oferta" style="padding-top:20px">
  <div class="w">
   <span class="kick rv">Oferta de lançamento</span>
-  <h2 class="rv">Leve a máquina <span class="ac">hoje</span></h2>
+  <h2 class="rv">A skill <span class="ac">+ as aulas</span></h2>
   <div class="offer rv">
    <div class="de">DE <s>R$ 197</s> POR</div>
    <div class="p"><small>12x</small>R$ 10,02</div>
    <div class="px">ou <span class="ac">R$ 97</span> no Pix</div>
    <ul>
-    <li>A máquina de vídeos animados</li>
-    <li>Gerador de capas</li>
-    <li>Canal com identidade própria</li>
-    <li>23 aulas: do zero ao canal monetizado</li>
+    <li>A skill que faz os vídeos e as capas</li>
+    <li>Aulas: criar o canal do zero</li>
+    <li>Aulas: viralizar</li>
+    <li>Aulas: monetizar no YouTube e TikTok</li>
     <li>Acesso vitalício · 7 dias de garantia</li>
    </ul>
    <p class="small" style="margin-bottom:8px">O preço sobe pra R$ 197 em</p>
    <div class="timer"><div><b data-t="d">0</b><span>DIAS</span></div><div><b data-t="h">00</b><span>HORAS</span></div><div><b data-t="m">00</b><span>MIN</span></div><div><b data-t="s">00</b><span>SEG</span></div></div>
-   <a class="btn" href="https://pay.cakto.com.br/i2tjv9j_1392625">QUERO A MÁQUINA POR R$ 97 →</a>
+   <a class="btn" href="https://pay.cakto.com.br/i2tjv9j_1392625">GARANTIR POR 12x DE R$ 10,02 →</a>
    <div class="seals"><span>Pagamento seguro</span><span>·</span><span>Acesso imediato</span></div>
   </div>
  </div>
@@ -479,7 +476,7 @@ footer p+p{margin-top:6px}
   <div class="faq">
    <details class="rv"><summary>Preciso pagar alguma ferramenta?</summary><p>Só o Claude Pro (cerca de R$ 110/mês, ou ~R$ 92/mês no anual). A voz é grátis. Nada de IA de vídeo nem editor.</p></details>
    <details class="rv"><summary>Preciso saber programar?</summary><p>Não. Você conversa com o Claude em português. Ele roda tudo sozinho.</p></details>
-   <details class="rv"><summary>Serve pra qualquer nicho?</summary><p>Serve. Bíblico, curiosidades, histórias, infantil. A máquina cria a cara do seu canal.</p></details>
+   <details class="rv"><summary>Serve pra qualquer nicho?</summary><p>Serve. Bíblico, curiosidades, histórias, infantil. A skill cria a cara do seu canal.</p></details>
    <details class="rv"><summary>Preciso saber editar?</summary><p>Não. É pra quem nunca editou nada. Tudo mostrado na tela, clique por clique.</p></details>
    <details class="rv"><summary>Preciso aparecer ou gravar a voz?</summary><p>Não. Esse é o ponto do canal dark.</p></details>
    <details class="rv"><summary>Tem ganho garantido?</summary><p>Não existe ganho garantido, e quem promete isso mente. Depende das regras do <span class="ytr">YouTube</span> e do TikTok e de você postar com constância. Eu te dou o caminho e a máquina.</p></details>
@@ -491,14 +488,14 @@ footer p+p{margin-top:6px}
 <section class="final">
  <div class="w">
   <h2 class="rv">Seu primeiro vídeo <span class="ac">sai hoje.</span></h2>
-  <div class="rv" style="margin-top:34px"><a class="btn" href="https://pay.cakto.com.br/i2tjv9j_1392625">QUERO A MÁQUINA →</a></div>
+  <div class="rv" style="margin-top:34px"><a class="btn" href="https://pay.cakto.com.br/i2tjv9j_1392625">QUERO FAZER VÍDEOS ASSIM →</a></div>
   <p class="small rv" style="margin-top:12px">12x de R$ 10,02 · ou R$ 97 no Pix</p>
  </div>
 </section>
 
 <footer><div class="w"><p>O Funcionário Invisível · Caio Frattini</p><p>Números de canais citados: estimativas públicas do vidIQ (30/11/2026), só como exemplo do mercado. Sem ligação com YouTube, TikTok, Google ou Anthropic.</p></div></footer>
 
-<div class="sticky" id="sticky"><a href="https://pay.cakto.com.br/i2tjv9j_1392625">GARANTIR POR R$ 97 →</a></div>
+<div class="sticky" id="sticky"><a href="https://pay.cakto.com.br/i2tjv9j_1392625">GARANTIR POR 12x DE R$ 10,02 →</a></div>
 
 <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
@@ -528,6 +525,17 @@ const baV=[...document.querySelectorAll('.ba video')];
 new IntersectionObserver(es=>es.forEach(e=>baV.forEach(x=>e.isIntersecting?x.play().catch(()=>{}):x.pause())),{threshold:.2}).observe(document.querySelector('.ba'));
 document.querySelectorAll('.ba .snd').forEach(b=>b.addEventListener('click',()=>{const vd=b.parentElement.querySelector('video');const on=vd.muted;
  [...baV,...fanV].forEach(x=>{x.muted=true;const s=x.parentElement.querySelector('.snd');if(s)s.innerHTML=IC_OFF;});if(on){vd.muted=false;vd.currentTime=0;vd.play();b.innerHTML=IC_ON;}}));
+
+const vA=document.getElementById('vAntes'),vD=document.getElementById('vDepois'),ouv=document.getElementById('ouvir');
+ouv.querySelector('.oi').innerHTML=IC_ON.replace(/#141110/g,'currentColor');
+let mexeu=false;['click','keydown'].forEach(ev=>addEventListener(ev,()=>{mexeu=true;},{capture:true,passive:true}));
+function calaTudo(){[...fanV,...baV].forEach(x=>{x.muted=true;const s=x.parentElement.querySelector('.snd');if(s)s.innerHTML=IC_OFF;});}
+function setIc(v,on){const s=v.parentElement.querySelector('.snd');if(s)s.innerHTML=on?IC_ON:IC_OFF;}
+function ouvirDif(){calaTudo();ouv.classList.add('on');vA.loop=false;vA.currentTime=0;vA.muted=false;setIc(vA,true);vA.play().catch(()=>{vA.muted=true;setIc(vA,false);ouv.classList.remove('on');});
+ vA.onended=()=>{vA.loop=true;vA.muted=true;setIc(vA,false);vA.play().catch(()=>{});vD.currentTime=0;vD.muted=false;setIc(vD,true);vD.play().catch(()=>{});vA.onended=null;};}
+ouv.addEventListener('click',ouvirDif);
+let jaTocou=false;
+new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting&&mexeu&&!jaTocou){jaTocou=true;ouvirDif();}}),{threshold:.55}).observe(document.querySelector('.ba'));
 function drawPath(){const box=document.getElementById('path'),r0=box.getBoundingClientRect();
  const pts=[...box.querySelectorAll('.ps .n')].map(n=>{const r=n.getBoundingClientRect();return [r.left-r0.left+r.width/2,r.top-r0.top+r.height/2];});
  let d=`M ${pts[0][0]} ${pts[0][1]}`;
@@ -554,16 +562,16 @@ if(window.gsap&&window.ScrollTrigger){
  gsap.utils.toArray('.ps').forEach(s=>gsap.fromTo(s,{opacity:0,x:s.classList.contains('l')?-80:80},{opacity:1,x:0,duration:.9,ease:'power3.out',scrollTrigger:{trigger:s,start:'top 72%',onEnter:()=>s.classList.add('on'),onLeaveBack:()=>s.classList.remove('on')}}));
  addEventListener('resize',()=>{drawPath();ScrollTrigger.refresh();});
  if(document.fonts)document.fonts.ready.then(()=>{gsap.set('.ps',{x:0});drawPath();gsap.utils.toArray('.ps').forEach(s=>{if(!s.classList.contains('on'))gsap.set(s,{x:s.classList.contains('l')?-80:80});});ScrollTrigger.refresh();});
- function reset(){tx.textContent='Responder ao Claude...';tx.classList.add('ph');snd.classList.remove('on');gsap.set([mu,file],{opacity:0,y:10});mu.textContent='';ma.textContent='';tools.forEach(t=>{t.classList.remove('ok');gsap.set(t,{opacity:0,y:8});});}
+ function reset(){tx.textContent='Responder ao Claude...';tx.classList.add('ph');snd.classList.remove('on');gsap.set([mu,file],{autoAlpha:0,y:10});mu.textContent='';ma.textContent='';tools.forEach(t=>{t.classList.remove('ok');gsap.set(t,{autoAlpha:0,y:8});});}
  reset();
  const tl=gsap.timeline({paused:true,repeat:-1,repeatDelay:2.5});const o={n:0},r={n:0};
  tl.call(reset).set(o,{n:0}).set(r,{n:0})
   .to(o,{n:PEDIDO.length,duration:2.4,ease:'none',onStart:()=>{tx.classList.remove('ph');snd.classList.add('on');},onUpdate:()=>{tx.innerHTML=PEDIDO.slice(0,Math.round(o.n))+'<span class="caret"></span>';}},0.4)
   .call(()=>{mu.textContent=PEDIDO;tx.textContent='Responder ao Claude...';tx.classList.add('ph');snd.classList.remove('on');})
-  .to(mu,{opacity:1,y:0,duration:.35})
+  .to(mu,{autoAlpha:1,y:0,duration:.35})
   .to(r,{n:RESP.length,duration:1.1,ease:'none',onUpdate:()=>{ma.textContent=RESP.slice(0,Math.round(r.n));}},'+=0.4');
- tools.forEach(t=>{tl.to(t,{opacity:1,y:0,duration:.3}).call(()=>t.classList.add('ok'),null,'+=0.9');});
- tl.call(()=>{fv.currentTime=0;fv.play().catch(()=>{});}).to(file,{opacity:1,y:0,duration:.45,ease:'back.out(1.6)'}).to({},{duration:5});
+ tools.forEach(t=>{tl.to(t,{autoAlpha:1,y:0,duration:.3}).call(()=>t.classList.add('ok'),null,'+=0.9');});
+ tl.call(()=>{fv.currentTime=0;fv.play().catch(()=>{});}).to(file,{autoAlpha:1,y:0,duration:.45,ease:'back.out(1.6)'}).to({},{duration:5});
  ScrollTrigger.create({trigger:'#app',start:'top 70%',end:'bottom 20%',onEnter:()=>tl.play(),onLeave:()=>tl.pause(),onEnterBack:()=>tl.play(),onLeaveBack:()=>tl.pause()});
 }else{document.documentElement.classList.remove('js');}
 </script>

@@ -111,8 +111,11 @@ nav a.in{font-family:'Archivo Black';font-size:14px;color:var(--ink);text-decora
 .mais{display:flex;align-items:center;gap:16px;max-width:1040px;margin:54px auto 0}
 .mais:before,.mais:after{content:'';flex:1;height:2px;background:var(--line)}
 .mais span{font-family:'Archivo Black';font-size:15px;letter-spacing:.6px;background:var(--a);color:#fff;border-radius:999px;padding:9px 18px;white-space:nowrap}
-.bonus .pk{position:relative}
-.bonus .pk .bd{position:absolute;top:18px;right:18px;background:var(--ink);color:#fff;font-family:'Archivo Black';font-size:11px;letter-spacing:.6px;border-radius:8px;padding:4px 9px}
+.mods{display:flex;flex-wrap:wrap;justify-content:center;gap:20px;max-width:1080px;margin:30px auto 0}
+.mods figure{width:calc(20% - 16px);text-align:center}
+.mods img{width:100%;aspect-ratio:2/3;object-fit:cover;border-radius:16px;border:4px solid var(--ink);box-shadow:0 18px 40px rgba(20,17,16,.2);transition:transform .25s}
+.mods img:hover{transform:translateY(-6px) rotate(-1deg)}
+.mods figcaption{font-family:'Archivo Black';font-size:14px;margin-top:10px}
 .offer li.b{color:var(--ink)}
 .offer li.b em{font-style:normal;font-family:'Archivo Black';font-size:11px;letter-spacing:.5px;background:var(--a);color:#fff;border-radius:6px;padding:2px 7px;margin-right:6px;vertical-align:1px}
 
@@ -162,6 +165,7 @@ footer p+p{margin-top:6px}
  .grid .cel:nth-child(7){display:none}
  .covers img{width:calc(50% - 6px);border-width:4px;border-radius:14px}
  .covers img:nth-child(7){display:none}
+ .mods{gap:12px}.mods figure{width:calc(50% - 6px)}.mods figcaption{font-size:13px}
  .passos,.pack,.cases{grid-template-columns:1fr}
  .pack .pk.main{grid-template-columns:1fr;text-align:center}
  .case .bt{flex-direction:column;align-items:flex-start}
@@ -183,7 +187,7 @@ footer p+p{margin-top:6px}
  <div class="w">
   <span class="kick rv">Vídeos 3D virais com o Claude</span>
   <h1 class="rv">Vídeos 3D virais. <span class="ac">Com um prompt só.</span></h1>
-  <p class="sub rv">Sem saber editar. Você pede pro Claude e recebe o vídeo pronto pra postar. E de bônus, o passo a passo pra viralizar e monetizar o canal.</p>
+  <p class="sub rv">Sem saber editar. Sem aparecer.</p>
   <div class="vsl rv">
    <video id="vsl" src="assets/v2/vsl.mp4" poster="assets/v2/vsl-capa.jpg" playsinline preload="metadata"></video>
    <button class="play" id="play" aria-label="Assistir"><i></i>ASSISTIR COM SOM · 1 MIN</button>
@@ -196,7 +200,6 @@ footer p+p{margin-top:6px}
  <div class="w">
   <span class="kick rv">Feitos com um pedido</span>
   <h2 class="rv">Olha o que sai <span class="ac">de um prompt.</span></h2>
-  <p class="sub2 rv">Cada vídeo saiu de uma frase escrita pro Claude. Ninguém abriu editor.</p>
   <div class="grid" id="grid"></div>
  </div>
 </section>
@@ -206,9 +209,9 @@ footer p+p{margin-top:6px}
   <span class="kick rv">Como funciona</span>
   <h2 class="rv">Três passos. <span class="ac">Só isso.</span></h2>
   <div class="passos">
-   <div class="pk rv"><div class="n">1</div><h3>Você pede</h3><p>Escreve a ideia do vídeo em português, do seu jeito.</p><div class="bolha" id="digita"></div></div>
-   <div class="pk rv"><div class="n">2</div><h3>O Claude monta</h3><p>Com a skill, ele faz o vídeo inteiro sozinho.</p><div class="chips"><span>Roteiro</span><span>Cenário 3D</span><span>Personagens</span><span>Câmera de cinema</span><span>Legenda</span><span>Som</span></div></div>
-   <div class="pk rv"><div class="n">3</div><h3>Você posta</h3><p>Sai em pé (9:16), pronto pra subir onde você quiser.</p><div class="redes"><span>TikTok</span><span>Reels</span><span>YouTube Shorts</span></div></div>
+   <div class="pk rv"><div class="n">1</div><h3>Você pede</h3><div class="bolha" id="digita"></div></div>
+   <div class="pk rv"><div class="n">2</div><h3>O Claude monta</h3><div class="chips"><span>Roteiro</span><span>Cenário 3D</span><span>Personagens</span><span>Câmera de cinema</span><span>Legenda</span><span>Som</span></div></div>
+   <div class="pk rv"><div class="n">3</div><h3>Você posta</h3><div class="redes"><span>TikTok</span><span>Reels</span><span>YouTube Shorts</span></div></div>
   </div>
  </div>
 </section>
@@ -217,7 +220,7 @@ footer p+p{margin-top:6px}
  <div class="w">
   <span class="kick rv">Mesmo pedido</span>
   <h2 class="rv">Sem a skill × <span class="ac">com a skill.</span></h2>
-  <p class="sub2 rv">O pedido foi o mesmo: "faz um vídeo sobre uma cidade onde é proibido mentir". Liga o som e compara.</p>
+  <p class="sub2 rv">Liga o som.</p>
   <div class="ba rv">
    <div class="col ruim"><span class="tag2">SEM A SKILL</span>
     <div class="phn"><video src="assets/v2/ruim.mp4" muted loop playsinline autoplay data-som></video><button class="snd">OUVIR</button></div>
@@ -234,14 +237,12 @@ footer p+p{margin-top:6px}
  <div class="w">
   <span class="kick rv">E a capa também</span>
   <h2 class="rv">Ele te entrega <span class="ac">o prompt da capa.</span></h2>
-  <p class="sub2 rv">A skill escolhe o melhor quadro do vídeo e escreve o prompt pronto. É só colar no ChatGPT com o print.</p>
   <div class="prompt rv">
    <div class="top"><i></i><i></i><i></i><span>Claude</span></div>
    <div class="u">Agora me passa o prompt da capa</div>
-   <div class="a">Pronto. Cola isso no ChatGPT junto com o print da cena:<code>Use a imagem anexada como referência. Crie a capa vertical (9:16), 3D colorido. Texto grande no terço de cima: "NESSA CIDADE É PROIBIDO <mark>MENTIR</mark>", com a palavra MENTIR em amarelo.</code></div>
+   <div class="a"><code>Use a imagem anexada como referência. Crie a capa vertical (9:16), 3D colorido. Texto grande no terço de cima: "NESSA CIDADE É PROIBIDO <mark>MENTIR</mark>", com a palavra MENTIR em amarelo.</code></div>
   </div>
   <div class="covers rv" id="covers"></div>
-  <p class="sub2 rv">Capa que faz a pessoa parar de rolar e clicar.</p>
  </div>
 </section>
 
@@ -266,19 +267,17 @@ footer p+p{margin-top:6px}
 <section style="padding-top:40px">
  <div class="w">
   <span class="kick rv">O que você recebe</span>
-  <h2 class="rv">A skill que faz os vídeos. <span class="ac">E o passo a passo pra viralizar.</span></h2>
+  <h2 class="rv">A skill <span class="ac">+ o passo a passo.</span></h2>
   <div class="pack">
-   <div class="pk main rv"><div class="ic">3D</div><div><h3>A Skill Shorts 3D</h3><p>O que faz o Claude criar vídeos 3D nesse nível com um pedido só. Vem com o prompt da capa de cada vídeo e 7 roteiros modelo.</p></div></div>
+   <div class="pk main rv"><div class="ic">3D</div><div><h3>Skill Shorts 3D</h3><p>Vídeo 3D com um pedido · prompt da capa · 7 roteiros modelo</p></div></div>
   </div>
   <div class="mais rv"><span>+ BÔNUS: AULAS PASSO A PASSO</span></div>
-  <p class="sub2 rv">Ter o vídeo é metade. A outra metade é saber o que postar, como prender e como ganhar com isso. A gente te ensina tudo.</p>
-  <div class="pack bonus">
-   <div class="pk rv"><span class="bd">BÔNUS</span><div class="ic">01</div><h3>Roteiro que viraliza</h3><p>A fórmula do roteiro que prende até o fim: o gancho dos 2 primeiros segundos e o ritmo que não deixa a pessoa rolar.</p></div>
-   <div class="pk rv"><span class="bd">BÔNUS</span><div class="ic">02</div><h3>Narração que prende</h3><p>Onde gerar de graça a voz que segura a pessoa, e como deixar ela no ritmo certo.</p></div>
-   <div class="pk rv"><span class="bd">BÔNUS</span><div class="ic">03</div><h3>Modelar a gringa</h3><p>Como achar o que já está viralizando lá fora e no seu nicho, e transformar isso no seu vídeo.</p></div>
-   <div class="pk rv"><span class="bd">BÔNUS</span><div class="ic">04</div><h3>Capa que dá clique</h3><p>Como transformar o prompt da skill numa capa que faz a pessoa parar de rolar.</p></div>
-   <div class="pk rv"><span class="bd">BÔNUS</span><div class="ic">05</div><h3>Canal no ar</h3><p>Criar o canal no YouTube, no TikTok e no Instagram, e postar do jeito certo.</p></div>
-   <div class="pk rv"><span class="bd">BÔNUS</span><div class="ic">06</div><h3>Monetização</h3><p>Como monetizar no YouTube, no TikTok e no Instagram, e a rotina da semana pra manter o canal crescendo.</p></div>
+  <div class="mods rv">
+   <figure><img src="assets/v2/mod2.jpg" alt="Módulo 1º vídeo"><figcaption>Roteiro, voz e ritmo</figcaption></figure>
+   <figure><img src="assets/v2/mod3.jpg" alt="Módulo modelagem"><figcaption>Modelar a gringa</figcaption></figure>
+   <figure><img src="assets/v2/mod4.jpg" alt="Módulo capas"><figcaption>Capas que dão clique</figcaption></figure>
+   <figure><img src="assets/v2/mod5.jpg" alt="Módulo canais"><figcaption>Canal no ar</figcaption></figure>
+   <figure><img src="assets/v2/mod6.jpg" alt="Módulo monetização"><figcaption>Monetização</figcaption></figure>
   </div>
  </div>
 </section>
@@ -292,7 +291,7 @@ footer p+p{margin-top:6px}
    <div class="px">12x de</div>
    <div class="p"><small>R$</small>10,02</div>
    <div class="vista">ou R$ 97 à vista</div>
-   <ul><li>Skill Shorts 3D: vídeo 3D com um pedido</li><li>Prompt da capa de cada vídeo</li><li>7 roteiros modelo</li><li class="b"><em>BÔNUS</em>Roteiro que viraliza: gancho e ritmo</li><li class="b"><em>BÔNUS</em>Narração que prende</li><li class="b"><em>BÔNUS</em>Como modelar a gringa</li><li class="b"><em>BÔNUS</em>Capa que dá clique</li><li class="b"><em>BÔNUS</em>Criar o canal e postar do jeito certo</li><li class="b"><em>BÔNUS</em>Monetizar no YouTube, TikTok e Instagram</li><li>Acesso vitalício</li></ul>
+   <ul><li>Skill Shorts 3D</li><li>Prompt das capas</li><li>7 roteiros modelo</li><li class="b"><em>BÔNUS</em>Roteiro, voz e ritmo</li><li class="b"><em>BÔNUS</em>Modelar a gringa</li><li class="b"><em>BÔNUS</em>Canal no ar</li><li class="b"><em>BÔNUS</em>Monetização</li></ul>
    <a class="btn" href="https://pay.cakto.com.br/i2tjv9j_1392625">QUERO A SKILL →</a>
    <div class="seals"><span>Pagamento seguro</span><span>·</span><span>Acesso na hora</span><span>·</span><span>7 dias de garantia</span></div>
   </div>
@@ -303,7 +302,7 @@ footer p+p{margin-top:6px}
  <div class="w">
   <div class="gar rv">
    <div class="seal"><b>7</b><span>DIAS</span></div>
-   <div><h3>Risco <span class="ac">zero.</span></h3><p>Não gostou em 7 dias? Pede o reembolso e recebe todo o seu dinheiro de volta. Sem pergunta.</p></div>
+   <div><h3>Risco <span class="ac">zero.</span></h3><p>Não gostou? Seu dinheiro de volta em até 7 dias.</p></div>
   </div>
  </div>
 </section>
@@ -313,12 +312,10 @@ footer p+p{margin-top:6px}
   <h2 class="rv">Perguntas <span class="ac">frequentes</span></h2>
   <div class="faq">
    <details class="rv"><summary>Preciso saber editar?</summary><p>Não. É pra quem nunca editou nada. Você escreve o pedido e o Claude faz o resto.</p></details>
-   <details class="rv"><summary>Preciso saber programar?</summary><p>Não. Você conversa com o Claude em português, como num chat.</p></details>
    <details class="rv"><summary>Preciso aparecer ou gravar minha voz?</summary><p>Não. O vídeo sai com narração e legenda, sem você aparecer.</p></details>
    <details class="rv"><summary>Preciso pagar alguma ferramenta?</summary><p>Só o Claude Pro (cerca de R$ 110 por mês, ou perto de R$ 92 por mês no plano anual). A capa sai no ChatGPT. Nada de IA de vídeo nem editor.</p></details>
    <details class="rv"><summary>Serve pra qualquer nicho?</summary><p>Serve. Histórias, curiosidades, bíblico, infantil. Você escolhe o tema e o Claude cria o vídeo.</p></details>
    <details class="rv"><summary>Tem ganho garantido?</summary><p>Não existe ganho garantido, e quem promete isso mente. O resultado depende das regras de cada rede e de você postar com constância. A gente te dá a ferramenta e o caminho.</p></details>
-   <details class="rv"><summary>O que tem nas aulas bônus?</summary><p>O passo a passo completo pra transformar os vídeos num canal: roteiro que viraliza (gancho e ritmo), narração que prende, como modelar o que já viraliza na gringa, capa que dá clique, criar o canal e postar do jeito certo, e como monetizar no YouTube, no TikTok e no Instagram.</p></details>
    <details class="rv"><summary>Como recebo o acesso?</summary><p>Na hora, por e-mail, assim que o pagamento é aprovado.</p></details>
   </div>
  </div>
@@ -327,7 +324,6 @@ footer p+p{margin-top:6px}
 <section class="final" style="padding-top:40px">
  <div class="w">
   <h2 class="rv">Um pedido. <span class="ac">Um vídeo 3D pronto.</span></h2>
-  <p class="sub2 rv">E o passo a passo pra transformar esses vídeos num canal que viraliza e monetiza.</p>
   <div class="cta rv"><a class="btn" href="https://pay.cakto.com.br/i2tjv9j_1392625">QUERO FAZER VÍDEOS ASSIM →</a><p class="small">12x de R$ 10,02 · ou R$ 97 à vista · 7 dias de garantia</p></div>
  </div>
 </section>

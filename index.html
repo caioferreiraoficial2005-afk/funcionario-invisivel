@@ -318,7 +318,7 @@ footer p+p{margin-top:6px}
 
 <footer><div class="w"><p>Shorts 3D com Claude · Frattini</p><p>Números de canais citados: dados públicos do vidIQ (29 e 30/11/2026), só como exemplo do formato. Sem ligação com YouTube, TikTok, Instagram, OpenAI, Google ou Anthropic.</p></div></footer>
 
-<div class="sticky" id="sticky"><a href="https://pay.cakto.com.br/i2tjv9j_1392625">GARANTIR POR 12x DE R$ 8,08 →</a></div>
+<div class="sticky on" id="sticky"><a href="https://pay.cakto.com.br/i2tjv9j_1392625">GARANTIR POR 12x DE R$ 8,08 →</a></div>
 
 <script>
 document.documentElement.classList.add("js");
@@ -340,7 +340,6 @@ const txt="Faz um vídeo sobre uma cidade onde é proibido mentir",dg=document.g
 setInterval(()=>{i=i>txt.length+25?0:i+1;dg.textContent=txt.slice(0,Math.min(i,txt.length))},70);
 const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add("vi");io.unobserve(e.target)}}),{threshold:.1});
 document.querySelectorAll(".rv").forEach(el=>io.observe(el));
-const st=document.getElementById("sticky");addEventListener("scroll",()=>st.classList.toggle("on",scrollY>900),{passive:true});
 </script>
 </body>
 </html>

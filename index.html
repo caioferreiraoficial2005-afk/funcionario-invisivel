@@ -3,10 +3,10 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Shorts 3D com Claude · Vídeos 3D virais com um prompt só</title>
-<meta name="description" content="Vídeos 3D virais sem saber editar. Você escreve um pedido pro Claude e recebe o Short pronto pra postar.">
+<title>Shorts 3D com Claude · Vídeos 3D com um pedido só</title>
+<meta name="description" content="Vídeos 3D sem saber editar nem animar. Você escreve um pedido pro Claude e recebe o Short pronto em MP4.">
 <meta property="og:title" content="Shorts 3D com Claude">
-<meta property="og:description" content="Vídeos 3D virais, sem saber editar, com um prompt só.">
+<meta property="og:description" content="Vídeos 3D assim, com um pedido só. Sem saber editar.">
 <meta property="og:image" content="https://funcionario-invisivel.vercel.app/assets/v2/vsl-capa.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -136,6 +136,7 @@ nav a.in{font-family:'Archivo Black';font-size:14px;color:var(--ink);text-decora
 .offer .px{font-family:'Archivo Black';font-size:19px;margin-top:10px}
 .offer .p{font-family:'Anton';font-size:clamp(64px,9vw,100px);color:var(--a);line-height:1;margin:6px 0}
 .offer .p small{font-size:.5em;margin-right:4px}
+.offer .req{font-size:13px;font-weight:700;color:var(--mut);margin-top:14px;line-height:1.4}
 .offer .vista{font-family:'Archivo Black';font-size:17px;color:var(--mut)}
 .offer ul{list-style:none;text-align:left;margin:26px auto;max-width:430px}
 .offer li{padding:10px 0 10px 32px;position:relative;font-weight:700;border-bottom:1px dashed var(--line)}
@@ -213,7 +214,7 @@ footer p+p{margin-top:6px}
  .hero h1{font-size:46px}
  .grid,.covers{gap:12px}
  .grid{gap:8px}
- .grid .cel{width:calc(33.33% - 6px);border-width:3px;border-radius:12px}
+ .grid .cel{width:calc(50% - 4px);border-width:3px;border-radius:14px}
  .covers{gap:12px}
  .covers img{width:calc(50% - 6px);border-width:4px;border-radius:14px}
  .covers img:nth-child(n+9){display:none}
@@ -241,9 +242,9 @@ footer p+p{margin-top:6px}
 
 <header class="hero">
  <div class="w">
-  <span class="kick rv">Vídeos 3D virais com o Claude</span>
-  <h1 class="rv">Vídeos 3D virais. <span class="ac">Com um prompt só.</span></h1>
-  <p class="sub rv">Sem saber editar. Sem aparecer.</p>
+  <span class="kick rv">Vídeos 3D com o Claude</span>
+  <h1 class="rv">Vídeos 3D assim. <span class="ac">Com um pedido&nbsp;só.</span></h1>
+  <p class="sub rv">Sem saber editar. Sem saber animar. Sem aparecer.</p>
   <div class="badge rv"><span style="white-space:nowrap">PROMPT GRÁTIS</span> <b>LIBERADO APÓS O VÍDEO</b></div>
   <div class="vsl rv">
    <video id="vsl" src="assets/v2/vsl.mp4" poster="assets/v2/vsl-capa.jpg" playsinline preload="metadata" disablepictureinpicture controlslist="nodownload noplaybackrate noremoteplayback"></video>
@@ -253,7 +254,7 @@ footer p+p{margin-top:6px}
   </div>
   <div class="gate rv" id="gate">
    <div class="lin"><div class="cad" id="cad"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#141110" stroke-width="2.4" stroke-linecap="round"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg></div><div class="tx" id="gtx">Assista até o final pra liberar o prompt grátis<small id="gsub">Ele faz o seu Claude criar vídeos 3D simples e entregar em MP4.</small></div></div>
-   <p class="nivel"><b>Quer que os seus vídeos fiquem no nível dos que mostramos aqui?</b> Isso é só com a skill completa: o jeito certo de desenhar os personagens, mais de 200 texturas, regras de física e câmera de cinema.</p>
+   <p class="nivel"><b>Quer fazer vídeos no nível dos que você acabou de ver?</b> Isso é com a skill completa: ela dá ao seu Claude um motor 3D, mais de 200 texturas e o jeito certo de fazer personagens, cenários e câmera de cinema.</p>
    <div class="barra"><i id="barra"></i></div>
    <div class="trava"><p>Você vai ser o meu estúdio de animação. Juntos vamos criar um vídeo curto animado em 3D e feito 100% em código com Three.js. ETAPA 1. PERGUNTAS. Qual é o nicho do seu canal? Qual é a história deste vídeo? Quem são os personagens? ETAPA 2. ROTEIRO VIRAL DE 1 MINUTO. GANCHO: uma pergunta estranha ou uma frase chocante. ETAPA 3. A NARRAÇÃO.</p></div>
    <div class="livre">
@@ -262,16 +263,16 @@ footer p+p{margin-top:6px}
     <ol class="como"><li>Abra uma conversa nova no Claude (claude.ai ou o app).</li><li>Cole o prompt e mande.</li><li>Responda as perguntas dele. No fim ele te entrega o vídeo em MP4.</li></ol>
     <p class="small" style="margin-top:8px">Funciona melhor no Claude Pro. Na conta grátis o limite pode acabar antes do vídeo ficar pronto.</p>
     <div class="up">
-     <h3>Quer no nível <span class="ac">dos nossos canais?</span></h3>
+     <h3>Olha o que muda <span class="ac">com a skill completa.</span></h3>
      <div class="cols">
-      <div class="cl gr"><b>PROMPT GRÁTIS</b><ul><li>Vídeo 3D simples</li><li>Bonequinhos básicos</li><li>Texturas desenhadas na hora</li><li>Você ajusta tudo na conversa</li></ul></div>
-      <div class="cl sk"><b>SKILL SHORTS 3D</b><ul><li>Mais de 200 texturas prontas</li><li>Jeito certo de desenhar os personagens, com expressões</li><li>Regras de física e de câmera de cinema</li><li>Narração encaixada, trilha e efeitos</li><li>Conferência automática de cada cena</li><li>Prompt das capas e roteiros modelo</li></ul></div>
+      <div class="cl gr"><b>PROMPT GRÁTIS</b><ul><li>Vídeo 3D simples</li><li>Bonequinhos básicos</li><li>Texturas desenhadas na hora</li><li>Animação mais simples</li><li>Você ajusta tudo na conversa</li></ul></div>
+      <div class="cl sk"><b>SKILL SHORTS 3D</b><ul><li>Motor 3D no seu computador</li><li>Mais de 200 texturas prontas</li><li>Personagens com expressões</li><li>Personagens que pegam objetos e andam pela casa</li><li>Regras de física e de câmera de cinema</li><li>Narração encaixada, trilha e efeitos</li><li>Conferência automática de cada cena</li><li>Prompt das capas e roteiros modelo</li></ul></div>
      </div>
      <div class="cta"><a class="btn" href="#oferta">QUERO A SKILL COMPLETA →</a></div>
     </div>
    </div>
   </div>
-  <div class="cta rv"><a class="btn" href="https://pay.cakto.com.br/i2tjv9j_1392625">GARANTIR A SKILL COMPLETA →</a><p class="small">12x de R$ 6,92</p></div>
+  <div class="cta rv"><a class="btn" href="https://pay.cakto.com.br/i2tjv9j_1392625">QUERO A SKILL COMPLETA →</a><p class="small">R$ 37 à vista · acesso na hora</p></div>
  </div>
 </header>
 
@@ -308,7 +309,7 @@ footer p+p{margin-top:6px}
    <div class="vs">VS</div>
    <div class="col bom"><span class="tag2">COM A SKILL</span>
     <div class="phn"><video src="assets/v2/bom-v19.mp4" poster="assets/v2/p-bom-v19.jpg" muted loop playsinline autoplay data-som></video><button class="snd">OUVIR</button></div>
-    <ul><li>Mundo 3D com câmera viva</li><li>Narração que prende</li><li>Legenda e som</li></ul></div>
+    <ul><li>Mundo 3D com câmera viva</li><li>Personagens que fazem coisas</li><li>Narração, legenda e som</li></ul></div>
   </div>
  </div>
 </section>
@@ -316,7 +317,7 @@ footer p+p{margin-top:6px}
 <section>
  <div class="w">
   <span class="kick rv">E a capa também</span>
-  <h2 class="rv">Ele te entrega <span class="ac">o prompt da capa.</span></h2>
+  <h2 class="rv">Vídeo pronto. <span class="ac">E o prompt da capa.</span></h2>
   <div class="prompt rv">
    <div class="top"><i></i><i></i><i></i><span>Claude</span></div>
    <div class="u">Agora me passa o prompt da capa</div>
@@ -347,11 +348,11 @@ footer p+p{margin-top:6px}
 <section style="padding-top:40px">
  <div class="w">
   <span class="kick rv">O que você recebe</span>
-  <h2 class="rv">A skill <span class="ac">+ o passo a passo.</span></h2>
+  <h2 class="rv">Tudo pra fazer <span class="ac">os seus vídeos 3D.</span></h2>
   <div class="pack">
-   <div class="pk main rv"><div class="ic">3D</div><div><h3>Skill Shorts 3D</h3><p>Vídeo 3D com um pedido · prompt da capa · 7 roteiros modelo</p></div></div>
+   <div class="pk main rv"><div class="ic">3D</div><div><h3>Skill Shorts 3D + motor 3D</h3><p>Vídeo 3D em MP4 com um pedido · mais de 200 texturas · personagens, cenários e objetos · prompt da capa · 7 roteiros modelo</p></div></div>
   </div>
-  <div class="mais rv"><span>+ BÔNUS: AULAS PASSO A PASSO</span></div>
+  <div class="mais rv"><span>+ BÔNUS: AULAS PRA TRANSFORMAR OS VÍDEOS NUM CANAL</span></div>
   <div class="mods rv">
    <figure><img src="assets/v2/mod2.jpg" alt="Módulo 1º vídeo"><figcaption>Roteiro, voz e ritmo<small>O roteiro que prende até o fim e a voz que segura a pessoa.</small></figcaption></figure>
    <figure><img src="assets/v2/mod3.jpg" alt="Módulo modelagem"><figcaption>Modelar a gringa<small>Achar o que já viraliza lá fora e fazer a sua versão.</small></figcaption></figure>
@@ -364,16 +365,16 @@ footer p+p{margin-top:6px}
 
 <section id="oferta" style="padding-top:40px">
  <div class="w">
-  <span class="kick rv">Oferta de lançamento</span>
-  <h2 class="rv">A skill <span class="ac">+ o passo a passo.</span></h2>
+  <span class="kick rv">Acesso completo</span>
+  <h2 class="rv">Comece a fazer <span class="ac">os seus vídeos 3D.</span></h2>
   <div class="offer rv">
-   <div class="de">DE <s>R$ 197</s> POR</div>
-   <div class="px">12x de</div>
-   <div class="p"><small>R$</small>6,92</div>
-   <div class="vista">ou R$ 67 à vista</div>
-   <ul><li>Skill Shorts 3D</li><li>Prompt das capas</li><li>7 roteiros modelo</li><li class="b"><em>BÔNUS</em>Roteiro, voz e ritmo</li><li class="b"><em>BÔNUS</em>Modelar a gringa</li><li class="b"><em>BÔNUS</em>Canal no ar</li><li class="b"><em>BÔNUS</em>Monetização</li></ul>
+   <div class="px">pagamento único</div>
+   <div class="p"><small>R$</small>37</div>
+   <div class="vista">à vista · ou em até 8x no cartão</div>
+   <ul><li>Skill Shorts 3D + motor 3D</li><li>Mais de 200 texturas</li><li>Prompt das capas</li><li>7 roteiros modelo</li><li class="b"><em>BÔNUS</em>Roteiro, voz e ritmo</li><li class="b"><em>BÔNUS</em>Modelar a gringa</li><li class="b"><em>BÔNUS</em>Canal no ar</li><li class="b"><em>BÔNUS</em>Monetização</li></ul>
    <a class="btn" href="https://pay.cakto.com.br/i2tjv9j_1392625">QUERO A SKILL →</a>
    <div class="seals"><span>Pagamento seguro</span><span>·</span><span>Acesso na hora</span><span>·</span><span>7 dias de garantia</span></div>
+   <p class="req">Você vai precisar de um computador com Windows 10 ou 11 e do Claude Pro (assinado à parte).</p>
   </div>
  </div>
 </section>
@@ -382,7 +383,7 @@ footer p+p{margin-top:6px}
  <div class="w">
   <div class="gar rv">
    <div class="seal"><b>7</b><span>DIAS</span></div>
-   <div><h3>Risco <span class="ac">zero.</span></h3><p>Não gostou? Seu dinheiro de volta em até 7 dias.</p></div>
+   <div><h3>Teste <span class="ac">na prática.</span></h3><p>Instale, faça os seus vídeos e veja com os seus olhos. Não era o que você esperava? Pede o reembolso em até 7 dias depois da compra.</p></div>
   </div>
  </div>
 </section>
@@ -391,9 +392,11 @@ footer p+p{margin-top:6px}
  <div class="w">
   <h2 class="rv">Perguntas <span class="ac">frequentes</span></h2>
   <div class="faq">
-   <details class="rv"><summary>Preciso saber editar?</summary><p>Não. É pra quem nunca editou nada. Você escreve o pedido e o Claude faz o resto.</p></details>
+   <details class="rv"><summary>Preciso saber editar ou programar?</summary><p>Não. É pra quem nunca editou nada. Você escreve o pedido e o Claude faz o resto.</p></details>
    <details class="rv"><summary>Preciso aparecer ou gravar minha voz?</summary><p>Não. O vídeo sai com narração e legenda, sem você aparecer.</p></details>
-   <details class="rv"><summary>Preciso pagar alguma ferramenta?</summary><p>Só o Claude Pro (cerca de R$ 110 por mês, ou perto de R$ 92 por mês no plano anual). A capa sai no ChatGPT. Nada de IA de vídeo nem editor.</p></details>
+   <details class="rv"><summary>Preciso pagar alguma ferramenta além da skill?</summary><p>Só o Claude Pro (cerca de R$ 110 por mês, ou perto de R$ 92 por mês no plano anual). A capa sai no ChatGPT. Nada de IA de vídeo nem editor.</p></details>
+   <details class="rv"><summary>Qual computador eu preciso?</summary><p>Um computador com Windows 10 ou 11 e uns 5 GB livres. O motor 3D roda no computador, então só pelo celular não dá. Placa de vídeo deixa mais rápido, mas não é obrigatória.</p></details>
+   <details class="rv"><summary>A instalação é difícil?</summary><p>Não. Você entrega o arquivo pro Claude e ele instala tudo sozinho. Você só dá 2 cliques quando ele pedir.</p></details>
    <details class="rv"><summary>Serve pra qualquer nicho?</summary><p>Serve. Histórias, curiosidades, bíblico, infantil. Você escolhe o tema e o Claude cria o vídeo.</p></details>
    <details class="rv"><summary>Tem ganho garantido?</summary><p>Não existe ganho garantido, e quem promete isso mente. O resultado depende das regras de cada rede e de você postar com constância. A gente te dá a ferramenta e o caminho.</p></details>
    <details class="rv"><summary>Como recebo o acesso?</summary><p>Na hora, por e-mail, assim que o pagamento é aprovado.</p></details>
@@ -404,13 +407,13 @@ footer p+p{margin-top:6px}
 <section class="final" style="padding-top:40px">
  <div class="w">
   <h2 class="rv">Um pedido. <span class="ac">Um vídeo 3D pronto.</span></h2>
-  <div class="cta rv"><a class="btn" href="https://pay.cakto.com.br/i2tjv9j_1392625">GARANTIR A SKILL COMPLETA →</a><p class="small">12x de R$ 6,92</p></div>
+  <div class="cta rv"><a class="btn" href="https://pay.cakto.com.br/i2tjv9j_1392625">QUERO FAZER OS MEUS VÍDEOS →</a><p class="small">R$ 37 à vista · acesso na hora · 7 dias de garantia</p></div>
  </div>
 </section>
 
 <footer><div class="w"><p>Shorts 3D com Claude · Frattini</p><p>Números de canais citados: dados públicos do vidIQ (29 e 30/11/2026), só como exemplo do formato. Sem ligação com YouTube, TikTok, Instagram, OpenAI, Google ou Anthropic.</p></div></footer>
 
-<div class="sticky on" id="sticky"><a href="https://pay.cakto.com.br/i2tjv9j_1392625">ACESSAR A SKILL COMPLETA<small>12x de R$ 6,92</small></a></div>
+<div class="sticky on" id="sticky"><a href="https://pay.cakto.com.br/i2tjv9j_1392625">ACESSAR A SKILL COMPLETA<small>R$ 37 à vista</small></a></div>
 
 <script>
 document.documentElement.classList.add("js");

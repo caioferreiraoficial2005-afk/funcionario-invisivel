@@ -48,6 +48,9 @@ nav a.in{font-family:'Archivo Black';font-size:14px;color:var(--ink);text-decora
 .grid .cel{width:calc(25% - 15px)}
 .cel{position:relative;aspect-ratio:9/16;border-radius:22px;overflow:hidden;background:#000;border:5px solid var(--ink);box-shadow:0 22px 50px rgba(20,17,16,.22)}
 .cel video{width:100%;height:100%;object-fit:cover}
+.longo{position:relative;max-width:960px;margin:46px auto 0;aspect-ratio:16/9;border-radius:22px;overflow:hidden;background:#000;border:6px solid var(--ink);box-shadow:0 26px 60px rgba(20,17,16,.25)}
+.longo video{width:100%;height:100%;object-fit:cover}
+.longo .pill{position:absolute;left:14px;top:14px;z-index:2;background:var(--ink);color:#fff;font-family:'Archivo Black';font-size:13px;letter-spacing:.5px;border-radius:999px;padding:7px 14px}
 
 .passos{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;max-width:1080px;margin:46px auto 0}
 .pk{background:#fff;border:2px solid var(--line);border-radius:20px;padding:26px}
@@ -88,7 +91,7 @@ nav a.in{font-family:'Archivo Black';font-size:14px;color:var(--ink);text-decora
 .prompt .a code{display:block;margin-top:10px;background:#fff;border:1px solid #e3dfd6;border-radius:12px;padding:12px 14px;font:14.5px/1.6 ui-monospace,Consolas,monospace}
 .prompt mark{background:#ffe27a;padding:0 3px}
 .covers{display:flex;flex-wrap:wrap;justify-content:center;gap:22px;max-width:1080px;margin:46px auto 0}
-.covers img{width:calc(25% - 17px);aspect-ratio:9/16;object-fit:cover;border-radius:18px;border:5px solid var(--ink);box-shadow:0 22px 50px rgba(20,17,16,.22);transition:transform .25s}
+.covers img{width:calc(14.28% - 19px);aspect-ratio:9/16;object-fit:cover;border-radius:18px;border:5px solid var(--ink);box-shadow:0 22px 50px rgba(20,17,16,.22);transition:transform .25s}
 .covers img:hover{transform:translateY(-8px) rotate(-1deg)}
 
 .cases{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-top:50px}
@@ -158,14 +161,54 @@ footer p+p{margin-top:6px}
 .js .rv{opacity:0;transform:translateY(34px);transition:opacity .6s,transform .6s}
 .js .rv.vi{opacity:1;transform:none}
 
+.badge{display:inline-flex;align-items:center;gap:10px;background:var(--ink);color:#fff;font-family:'Archivo Black';font-size:clamp(14px,1.6vw,17px);letter-spacing:.5px;border-radius:999px;padding:10px 20px;margin-bottom:22px}
+.badge b{background:var(--a);border-radius:999px;padding:3px 10px;font-weight:400}
+.gate{max-width:960px;margin:18px auto 0;background:#fff;border:3px solid var(--ink);border-radius:20px;padding:20px 22px;text-align:left;box-shadow:0 20px 50px rgba(20,17,16,.12)}
+.gate .lin{display:flex;align-items:center;gap:14px}
+.gate .cad{flex:none;width:46px;height:46px;border-radius:12px;background:var(--soft);display:flex;align-items:center;justify-content:center;font-size:22px}
+.gate .tx{font-family:'Archivo Black';font-size:clamp(15px,1.8vw,19px);line-height:1.2}
+.gate .tx small{display:block;font-family:'Inter';font-weight:600;font-size:14px;color:var(--mut);margin-top:3px}
+.barra{height:12px;border-radius:999px;background:var(--soft);margin-top:14px;overflow:hidden}
+.barra i{display:block;height:100%;width:0;background:var(--a);border-radius:999px;transition:width .4s}
+.trava{position:relative;margin-top:16px;border-radius:14px;background:#FAF9F5;border:1px solid #e3dfd6;padding:16px 18px;height:150px;overflow:hidden}
+.trava p{font:14px/1.7 ui-monospace,Consolas,monospace;color:#3a352e;filter:blur(5px);user-select:none}
+.trava:after{content:'';position:absolute;inset:0;background:linear-gradient(transparent 30%,rgba(250,249,245,.95))}
+.gate.ok{border-color:var(--ok)}
+.gate.ok .cad{background:#e3f4ea}
+.gate.ok .barra{display:none}
+.livre{display:none;margin-top:16px}
+.gate.ok .livre{display:block}
+.gate.ok .trava{display:none}
+.livre pre{max-height:260px;overflow:auto;white-space:pre-wrap;border-radius:14px;background:#FAF9F5;border:1px solid #e3dfd6;padding:16px 18px;font:13.5px/1.6 ui-monospace,Consolas,monospace;color:#28251f}
+.acoes{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin-top:14px}
+.acoes .btn{font-size:clamp(19px,2vw,23px);padding:15px 26px;border:0;cursor:pointer;background:var(--ok);box-shadow:0 14px 30px rgba(31,138,76,.35)}
+.acoes .btn:hover{background:#18723e}
+.acoes a.txt{font-weight:800;font-size:15px;color:var(--ink)}
+.como{margin-top:14px;font-weight:600;font-size:15px;color:#3b3431}
+.como li{margin:4px 0 0 20px}
+.up{margin-top:22px;border-top:2px dashed var(--line);padding-top:20px}
+.up h3{font-size:clamp(28px,3.2vw,38px)}
+.up .cols{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:14px}
+.up .cl{border-radius:16px;padding:16px 18px;border:2px solid var(--line)}
+.up .cl.sk{border-color:var(--a);background:#fff8f4}
+.up .cl b{font-family:'Archivo Black';font-size:15px;letter-spacing:.4px}
+.up ul{list-style:none;margin-top:8px}
+.up li{font-weight:700;font-size:14.5px;padding:4px 0 4px 24px;position:relative}
+.up .gr li:before{content:'•';position:absolute;left:8px;color:var(--mut)}
+.up .sk li:before{content:'✓';position:absolute;left:4px;color:var(--a);font-weight:900}
+.up .cta{margin-top:20px}
+
 @media(max-width:860px){
  section{padding:72px 0}
  .hero h1{font-size:46px}
  .grid,.covers{gap:12px}
- .grid .cel{width:calc(50% - 6px);border-width:4px;border-radius:18px}
- .grid .cel:nth-child(7){display:none}
- .covers img{width:calc(50% - 6px);border-width:4px;border-radius:14px}
- .covers img:nth-child(7){display:none}
+ .grid{gap:8px}
+ .grid .cel{width:calc(33.33% - 6px);border-width:3px;border-radius:12px}
+ .longo{border-width:4px;border-radius:16px;margin-top:30px}
+ .longo .pill{font-size:11px;left:8px;top:8px;padding:5px 10px}
+ .covers{gap:8px}
+ .covers img{width:calc(33.33% - 6px);border-width:3px;border-radius:10px}
+ .covers img:nth-child(n+13){display:none}
  .mods{gap:12px}.mods figure{width:calc(50% - 6px)}.mods figcaption{font-size:13px}.mods figcaption small{font-size:12px}
  .passos,.pack,.cases{grid-template-columns:1fr}
  .pack .pk.main{grid-template-columns:1fr;text-align:center}
@@ -176,6 +219,10 @@ footer p+p{margin-top:6px}
  .snd{height:32px;font-size:11px;padding:0 10px;right:8px;top:8px}
  .btn{font-size:19px;padding:16px 20px}
  .gar{flex-direction:column;text-align:center}
+ .up .cols{grid-template-columns:1fr}
+ .badge{font-size:12.5px;padding:8px 8px 8px 14px;gap:8px}
+ .badge b{white-space:nowrap;padding:4px 9px}
+ .gate{padding:16px}
  nav a.in{display:none}
 }
 </style>
@@ -189,9 +236,29 @@ footer p+p{margin-top:6px}
   <span class="kick rv">Vídeos 3D virais com o Claude</span>
   <h1 class="rv">Vídeos 3D virais. <span class="ac">Com um prompt só.</span></h1>
   <p class="sub rv">Sem saber editar. Sem aparecer.</p>
+  <div class="badge rv">PROMPT GRÁTIS <b>LIBERADO APÓS O VÍDEO</b></div>
   <div class="vsl rv">
    <video id="vsl" src="assets/v2/vsl.mp4" poster="assets/v2/vsl-capa.jpg" playsinline preload="metadata"></video>
    <button class="play" id="play" aria-label="Assistir"><i></i>ASSISTIR COM SOM · 1 MIN</button>
+  </div>
+  <div class="gate rv" id="gate">
+   <div class="lin"><div class="cad" id="cad"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#141110" stroke-width="2.4" stroke-linecap="round"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg></div><div class="tx" id="gtx">Assista até o final pra liberar o prompt grátis<small id="gsub">O prompt faz o seu Claude criar um vídeo 3D e te entregar em MP4.</small></div></div>
+   <div class="barra"><i id="barra"></i></div>
+   <div class="trava"><p>Você vai ser o meu estúdio de animação. Juntos vamos criar um vídeo curto animado em 3D e feito 100% em código com Three.js. ETAPA 1. PERGUNTAS. Qual é o nicho do seu canal? Qual é a história deste vídeo? Quem são os personagens? ETAPA 2. ROTEIRO VIRAL DE 1 MINUTO. GANCHO: uma pergunta estranha ou uma frase chocante. ETAPA 3. A NARRAÇÃO.</p></div>
+   <div class="livre">
+    <pre id="ptxt">Carregando o prompt...</pre>
+    <div class="acoes"><button class="btn" id="copiar">COPIAR PROMPT</button><a class="txt" href="prompt-gratis.txt" download="Prompt gratis Shorts 3D.txt">ou baixar em .txt</a></div>
+    <ol class="como"><li>Abra uma conversa nova no Claude (claude.ai ou o app).</li><li>Cole o prompt e mande.</li><li>Responda as perguntas dele. No fim ele te entrega o vídeo em MP4.</li></ol>
+    <p class="small" style="margin-top:8px">Funciona melhor no Claude Pro. Na conta grátis o limite pode acabar antes do vídeo ficar pronto.</p>
+    <div class="up">
+     <h3>Quer no nível <span class="ac">dos nossos canais?</span></h3>
+     <div class="cols">
+      <div class="cl gr"><b>PROMPT GRÁTIS</b><ul><li>Vídeo 3D simples</li><li>Bonequinhos básicos</li><li>Texturas desenhadas na hora</li><li>Você ajusta tudo na conversa</li></ul></div>
+      <div class="cl sk"><b>SKILL SHORTS 3D</b><ul><li>Mais de 200 texturas prontas</li><li>Jeito certo de desenhar os personagens, com expressões</li><li>Regras de física e de câmera de cinema</li><li>Narração encaixada, trilha e efeitos</li><li>Conferência automática de cada cena</li><li>Prompt das capas e roteiros modelo</li></ul></div>
+     </div>
+     <div class="cta"><a class="btn" href="#oferta">QUERO A SKILL COMPLETA →</a></div>
+    </div>
+   </div>
   </div>
   <div class="cta rv"><a class="btn" href="https://pay.cakto.com.br/i2tjv9j_1392625">QUERO FAZER VÍDEOS ASSIM →</a><p class="small">12x de R$ 6,92 · ou R$ 67 à vista · 7 dias de garantia</p></div>
  </div>
@@ -201,6 +268,8 @@ footer p+p{margin-top:6px}
  <div class="w">
   <span class="kick rv">Feitos com um pedido</span>
   <h2 class="rv">Olha o que sai <span class="ac">de um prompt.</span></h2>
+  <div class="longo rv"><span class="pill">VÍDEO LONGO · 9 MIN · PRÉVIA</span><video src="assets/v2/l-l01.mp4" poster="assets/v2/p-l01.jpg" muted loop playsinline autoplay preload="metadata"></video></div>
+  <p class="sub2 rv">Do Short de 1 minuto ao vídeo de 9 minutos.</p>
   <div class="grid" id="grid"></div>
  </div>
 </section>
@@ -228,7 +297,7 @@ footer p+p{margin-top:6px}
     <ul><li>Desenho parado</li><li>Voz de robô</li><li>Ninguém assiste</li></ul></div>
    <div class="vs">VS</div>
    <div class="col bom"><span class="tag2">COM A SKILL</span>
-    <div class="phn"><video src="assets/v2/bom.mp4" muted loop playsinline autoplay data-som></video><button class="snd">OUVIR</button></div>
+    <div class="phn"><video src="assets/v2/bom-l01.mp4" poster="assets/v2/p-bom-l01.jpg" muted loop playsinline autoplay data-som></video><button class="snd">OUVIR</button></div>
     <ul><li>Mundo 3D com câmera viva</li><li>Narração que prende</li><li>Legenda e som</li></ul></div>
   </div>
  </div>
@@ -335,14 +404,40 @@ footer p+p{margin-top:6px}
 
 <script>
 document.documentElement.classList.add("js");
-const VS=["mentir","perfume","dorme","porta","falar","arvore","relogio"];
+const VS=[["v19","p-v19"],["mentir","c-mentir"],["v15","p-v15"],["perfume","c-perfume"],["v20","p-v20"],["dorme","c-dorme"],["v13","p-v13"],["porta","c-porta"],["v18","p-v18"],["falar","c-falar"],["v14","p-v14"],["arvore","c-arvore"]];
+const CV=["l01","v19","v15","v20","v13","v18","v14","mentir","perfume","dorme","porta","falar","arvore","relogio"];
 const g=document.getElementById("grid"),cv=document.getElementById("covers");
-VS.forEach(n=>{
- g.insertAdjacentHTML("beforeend",`<div class="cel rv"><video src="assets/v2/l-${n}.mp4" poster="assets/v2/c-${n}.jpg" muted loop playsinline autoplay preload="metadata"></video></div>`);
- cv.insertAdjacentHTML("beforeend",`<img src="assets/v2/c-${n}.jpg" alt="Capa de vídeo">`);
-});
+VS.forEach(([n,ps])=>g.insertAdjacentHTML("beforeend",`<div class="cel rv"><video src="assets/v2/l-${n}.mp4" poster="assets/v2/${ps}.jpg" muted loop playsinline autoplay preload="metadata"></video></div>`));
+CV.forEach(n=>cv.insertAdjacentHTML("beforeend",`<img src="assets/v2/c-${n}.jpg" alt="Capa de vídeo">`));
 const v=document.getElementById("vsl"),p=document.getElementById("play");
 p.onclick=()=>{p.remove();v.controls=true;v.muted=false;v.play()};
+// prompt grátis: libera depois de assistir o vídeo de verdade (pular pra frente não conta)
+const gate=document.getElementById("gate"),barra=document.getElementById("barra");
+let visto=0,ult=null,livre=false;
+function liberar(){
+ if(livre)return;livre=true;gate.classList.add("ok");
+ document.getElementById("cad").innerHTML='<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#1f8a4c" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5 9-10"/></svg>';
+ document.getElementById("gtx").firstChild.textContent="Prompt liberado!";
+ document.getElementById("gsub").textContent="Copie e cole numa conversa nova do Claude.";
+ try{localStorage.setItem("pg_ok","1")}catch(e){}
+ fetch("prompt-gratis.txt").then(r=>r.text()).then(t=>{document.getElementById("ptxt").textContent=t});
+}
+try{if(localStorage.getItem("pg_ok")==="1")liberar()}catch(e){}
+v.addEventListener("timeupdate",()=>{
+ const t=v.currentTime;
+ if(ult!==null&&!v.paused&&!v.seeking){const d=t-ult;if(d>0&&d<1.5)visto+=d}
+ ult=t;
+ const dur=v.duration||80,f=Math.min(1,visto/(dur*.95));
+ barra.style.width=(f*100)+"%";
+ if(f>=1)liberar();
+});
+v.addEventListener("seeking",()=>{ult=null});
+v.addEventListener("ended",()=>{if(visto>=(v.duration||80)*.9)liberar()});
+document.getElementById("copiar").onclick=async e=>{
+ const t=document.getElementById("ptxt").textContent,b=e.currentTarget;
+ try{await navigator.clipboard.writeText(t)}catch(_){const a=document.createElement("textarea");a.value=t;document.body.appendChild(a);a.select();document.execCommand("copy");a.remove()}
+ b.textContent="COPIADO ✓";setTimeout(()=>b.textContent="COPIAR PROMPT",2500);
+};
 document.querySelectorAll(".snd").forEach(b=>b.onclick=()=>{
  const vid=b.parentElement.querySelector("video"),ligar=vid.muted;
  document.querySelectorAll("[data-som]").forEach(x=>x.muted=true);

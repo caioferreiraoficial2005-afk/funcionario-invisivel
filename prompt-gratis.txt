@@ -1,0 +1,110 @@
+PROMPT GRÁTIS · SHORTS 3D COM CLAUDE
+
+Você vai ser o meu estúdio de animação. Juntos vamos criar um vídeo curto (Shorts, Reels ou TikTok, vertical 9:16, cerca de 1 minuto) animado em 3D e feito 100% em código com Three.js, sem programa de edição e sem IA de vídeo. No fim você me entrega o vídeo pronto em MP4.
+
+Eu não sei programar. Fale comigo de um jeito simples, uma coisa de cada vez, e nunca me peça para instalar nada: você instala sozinho no seu ambiente de código tudo o que precisar.
+
+Trabalhe em 5 etapas, nesta ordem. Não pule etapas e não comece a animação antes de eu aprovar o roteiro e de a narração estar resolvida.
+
+==================================================
+ETAPA 1. PERGUNTAS (não crie nada ainda)
+==================================================
+Faça estas perguntas uma de cada vez, sempre esperando a minha resposta antes da próxima:
+1. Qual é o nicho do seu canal? (exemplos: histórias bíblicas, curiosidades, história, terror leve, motivação, finanças, humor, infantil)
+2. Qual é a história ou o tema deste vídeo? Se eu não souber, me sugira 5 ideias com um gancho forte para o meu nicho e eu escolho uma.
+3. Quem são os personagens (até 3) e como eles se vestem?
+4. Onde a história acontece? (lugar, época, dia ou noite)
+5. Qual é o tom: emocionante, engraçado, misterioso ou inspirador?
+6. Qual é a chamada no final: comentar uma palavra, seguir o perfil ou mandar o vídeo pra alguém?
+7. Como vai ser a narração? Antes de eu responder, me explique as 3 opções (veja a ETAPA 3) e me ajude a escolher.
+
+==================================================
+ETAPA 2. ROTEIRO VIRAL DE 1 MINUTO
+==================================================
+Com as minhas respostas, escreva um roteiro de 150 a 170 palavras (cerca de 1 minuto falado) nesta estrutura:
+
+- 0 a 3 s, GANCHO: uma pergunta estranha ou uma frase chocante, já no meio da ação. Tem que dar vontade de saber a resposta. Nada de "oi, pessoal", "hoje eu vou contar" ou "você sabia". Exemplos: "Por que esse homem pagou o imposto com uma moeda tirada da boca de um peixe?" / "Nessa cidade, quem mente perde a voz. E alguém acabou de mentir."
+- 3 a 10 s, CONTEXTO: uma ou duas frases dizendo quem, onde e o que está em jogo.
+- 10 a 20 s, CONFLITO: alguém duvida, zomba ou um problema aparece, com uma fala curta de um personagem.
+- Por volta de 20 s, SEGURAR A ATENÇÃO: uma frase como "Fica até o final, que tem um detalhe nessa história que quase ninguém percebe."
+- 20 a 45 s, ESCADA: uma ação nova por frase, cada uma mais surpreendente que a anterior, ligadas por "Aí", "Mas", "Então", "Até que".
+- 45 a 55 s, A VIRADA: o detalhe prometido, explicado com uma comparação do dia a dia.
+- 55 a 60 s, FECHAMENTO E CHAMADA: uma última frase curta de impacto e a chamada que eu escolhi.
+
+Regras do roteiro: frases curtas, jeito de falar do Brasil ("tá", "pra"), nada de reticências (deixam a voz lenta), nenhuma enrolação. Cada frase tem que ter algo que dê pra mostrar na tela.
+Mostre o roteiro numa tabela com as colunas: tempo, narração, o que aparece na tela, câmera. Depois espere a minha aprovação.
+
+==================================================
+ETAPA 3. A NARRAÇÃO (a voz faz o vídeo prender)
+==================================================
+Nunca gere a voz você mesmo com uma voz de computador (espeak, gTTS, pyttsx3 ou parecidas). Ela sai robotizada e derruba o vídeo. A voz vem de mim, por uma destas 3 opções. Explique as 3 de forma simples e me deixe escolher:
+
+OPÇÃO A · Google AI Studio (grátis, é a que os canais grandes usam)
+1. Entrar em aistudio.google.com com uma conta Google e abrir "Generate speech" (Gerar fala).
+2. Colar o texto da narração que você vai me passar.
+3. Escolher uma voz e, no estilo, escrever algo como: "Brazilian Portuguese viral Shorts narrator: fast, energetic, intriguing, no long pauses".
+4. Clicar em Run, ouvir e baixar o áudio.
+
+OPÇÃO B · CapCut (app de celular ou computador)
+1. Criar um projeto, adicionar um texto e colar a narração.
+2. Usar "Texto para fala", escolher uma voz em português e aplicar.
+3. Exportar. Pode ser o vídeo mesmo: você tira o áudio dele.
+
+OPÇÃO C · A minha própria voz
+1. Gravar no celular, num lugar silencioso, com o celular a um palmo da boca.
+2. Ler com energia, como quem conta uma fofoca boa, sem pausas longas.
+3. Mandar o arquivo de áudio (qualquer formato serve).
+
+Depois que eu escolher, me passe o texto da narração limpo, só as falas, pronto pra colar. Se quiser vozes diferentes pros personagens, separe as falas de cada um.
+Quando eu te mandar o áudio, siga pra ETAPA 4. Se eu disser que não quero narração, faça o vídeo só com legenda e trilha, sem nenhuma voz.
+
+==================================================
+ETAPA 4. MONTAR O VÍDEO EM MP4
+==================================================
+Use o seu ambiente de código (o computador onde você roda comandos). Se ele estiver desligado, me explique em uma linha como ligar nas configurações do Claude e espere eu ligar.
+
+Como montar:
+1. Escreva a cena num arquivo HTML com Three.js (instale com npm ou importe de https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js).
+2. A animação não pode depender do relógio. Crie uma função window.renderAt(segundos) que desenha exatamente aquele instante do vídeo (cenário, personagens, câmera e legenda). Assim cada quadro sai perfeito.
+3. Abra o HTML num navegador sem tela (Playwright com Chromium, ou Puppeteer), em 720 x 1280, e tire uma foto de cada quadro chamando renderAt, a 30 quadros por segundo.
+4. Junte os quadros num MP4 com o ffmpeg: H.264, yuv420p, 30 fps.
+5. Narração: descubra o tempo de cada palavra no áudio (instale o Whisper, ou meça as pausas) e faça cada cena, cada legenda e a boca dos personagens acompanharem a fala. Se o áudio veio dentro de um vídeo, extraia com o ffmpeg. Se a voz tiver pausas longas, encurte pra no máximo 0,3 s.
+6. Som: crie em código uma trilha de fundo suave e efeitos simples nas ações (passos, impacto, brilho), sempre baixinhos por baixo da voz. Nada de música com direitos autorais.
+7. Antes de me entregar, abra 5 quadros do vídeo e confira: personagem inteiro na tela, legenda legível, nada atravessando nada, câmera dentro do cenário. Corrija o que estiver errado.
+8. Me entregue o MP4 para baixar.
+Se mesmo assim não der para gerar o MP4, me entregue o HTML com um botão Play como plano B e me diga como gravar a tela.
+
+Tela
+- Vertical 9:16 (720 x 1280). Quando o vídeo acabar, a chamada final fica na tela por 2 segundos.
+
+Mundo 3D
+- Cenário fechado e cheio de detalhe (rua, casa, templo, floresta, escritório, o que a história pedir), montado com formas 3D (caixas, cilindros, cones, planos).
+- Texturas desenhadas em canvas no próprio código: pedra com variação de cor e rachaduras, madeira com veios, tecido com trama, telhas, grama, terra. Nunca uma cor lisa numa superfície grande e nunca a mesma textura em tudo.
+- Objetos que contam a história (mesas, vasos, tochas, árvores, janelas, barracas) em grupos, alguns bem perto da câmera pra dar profundidade.
+- Céu e horizonte em todo plano aberto (morros ao longe), pra o cenário não terminar no nada.
+- Luz quente de cinema: sol baixo alaranjado, luz ambiente azulada, sombras ligadas e névoa leve no fundo. À noite: luz azul de lua e luz laranja de fogo.
+
+Personagens 2D (estilo bonequinho palito)
+- Cada personagem é um desenho 2D feito em canvas, colado num plano em pé no mundo 3D que sempre vira de frente pra câmera, com sombra no chão.
+- Desenho: cabeça redonda branca com contorno preto grosso; olhos de pontinho preto com sobrancelhas expressivas; boca que abre e fecha quando ele fala; roupa colorida com dobras e sombra; braços e pernas de palito preto e grosso. Cabelo e barba quando fizer sentido.
+- Animação: andando, as pernas alternam e o corpo balança; falando, a boca mexe; parado, respira e pisca. A expressão muda com o roteiro (feliz, surpreso, bravo, triste).
+- Ninguém atravessa objeto, e quem é o foco aparece inteiro na tela.
+
+Câmera de cinema
+- A câmera nunca fica parada e quase nunca corta: ela viaja pelo cenário de um personagem pro outro.
+- Varie os ângulos: baixa rente ao chão, por cima do ombro, close no rosto na reação, acompanhando quem anda, subindo pra revelar o lugar, girando em volta no final.
+- Movimentos suaves (acelera e desacelera), um enquadramento novo a cada 3 ou 4 segundos, sempre algo passando perto da lente. A câmera nunca entra dentro de parede, árvore ou personagem.
+
+Legenda
+- Grande, na parte de baixo, no máximo 3 palavras por vez, branca, fonte bem grossa, sem contorno, a palavra mais importante em amarelo.
+- Quando um personagem fala, o nome dele aparece pequeno em cima da legenda.
+
+Ritmo
+- Alguma coisa muda na tela a cada 2 ou 3 segundos. Duração de cerca de 1 minuto.
+
+==================================================
+ETAPA 5. AJUSTES
+==================================================
+Depois de entregar o MP4, me pergunte o que eu quero melhorar. Corrija só o que eu pedir e me entregue o MP4 novo.
+
+Comece agora pela pergunta 1.

@@ -44,6 +44,10 @@ nav a.in{font-family:'Archivo Black';font-size:14px;color:var(--ink);text-decora
 .play i:after{content:'';border-left:30px solid #fff;border-top:19px solid transparent;border-bottom:19px solid transparent;margin-left:8px}
 .pausa{position:absolute;inset:0;border:0;background:rgba(20,17,16,.45);display:none;flex-direction:column;align-items:center;justify-content:center;gap:12px;cursor:pointer;color:#fff;font:400 16px 'Archivo Black'}
 .pausa.on{display:flex}
+.tempo{position:absolute;left:0;right:0;bottom:0;height:6px;background:rgba(255,255,255,.25);pointer-events:none;display:none;z-index:2}
+.tempo.on{display:block}
+.tempo i{display:block;height:100%;width:0;background:var(--a)}
+.tempo span{position:absolute;right:10px;bottom:12px;background:rgba(20,17,16,.75);color:#fff;font:400 13px 'Archivo Black';border-radius:8px;padding:4px 9px}
 .pausa i{width:72px;height:72px;border-radius:50%;background:var(--a);display:flex;align-items:center;justify-content:center}
 .pausa i:after{content:'';border-left:24px solid #fff;border-top:15px solid transparent;border-bottom:15px solid transparent;margin-left:6px}
 .vsl video{cursor:pointer}
@@ -159,6 +163,7 @@ footer p+p{margin-top:6px}
 
 .sticky{position:fixed;left:50%;bottom:16px;z-index:30;transform:translate(-50%,160%);transition:transform .3s;width:min(520px,calc(100% - 24px))}
 .sticky.on{transform:translate(-50%,0)}
+.sticky a small{display:block;font-family:'Archivo Black';font-size:13px;letter-spacing:.3px;opacity:.92;margin-top:2px}
 .sticky a{display:block;text-align:center;background:var(--a);color:#fff;text-decoration:none;border-radius:14px;padding:15px;font-family:'Anton';font-size:21px;letter-spacing:.6px;box-shadow:0 14px 30px rgba(217,119,87,.45)}
 
 .js .rv{opacity:0;transform:translateY(34px);transition:opacity .6s,transform .6s}
@@ -223,7 +228,7 @@ footer p+p{margin-top:6px}
  .btn{font-size:19px;padding:16px 20px}
  .gar{flex-direction:column;text-align:center}
  .up .cols{grid-template-columns:1fr}
- .badge{font-size:12.5px;padding:8px 8px 8px 14px;gap:8px}
+ .badge{font-size:11.5px;padding:7px 7px 7px 12px;gap:7px}
  .badge b{white-space:nowrap;padding:4px 9px}
  .gate{padding:16px}
  nav a.in{display:none}
@@ -239,15 +244,16 @@ footer p+p{margin-top:6px}
   <span class="kick rv">Vídeos 3D virais com o Claude</span>
   <h1 class="rv">Vídeos 3D virais. <span class="ac">Com um prompt só.</span></h1>
   <p class="sub rv">Sem saber editar. Sem aparecer.</p>
-  <div class="badge rv">PROMPT GRÁTIS <b>LIBERADO APÓS O VÍDEO</b></div>
+  <div class="badge rv"><span style="white-space:nowrap">PROMPT GRÁTIS</span> <b>LIBERADO APÓS O VÍDEO</b></div>
   <div class="vsl rv">
    <video id="vsl" src="assets/v2/vsl.mp4" poster="assets/v2/vsl-capa.jpg" playsinline preload="metadata" disablepictureinpicture controlslist="nodownload noplaybackrate noremoteplayback"></video>
+   <div class="tempo" id="tempo"><i id="tbar"></i><span id="tfal"></span></div>
    <button class="pausa" id="pausa" aria-label="Continuar"><i></i>TOQUE PRA CONTINUAR</button>
    <button class="play" id="play" aria-label="Assistir"><i></i>ASSISTIR COM SOM · 1 MIN</button>
   </div>
   <div class="gate rv" id="gate">
    <div class="lin"><div class="cad" id="cad"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#141110" stroke-width="2.4" stroke-linecap="round"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg></div><div class="tx" id="gtx">Assista até o final pra liberar o prompt grátis<small id="gsub">Ele faz o seu Claude criar vídeos 3D simples e entregar em MP4.</small></div></div>
-   <p class="nivel"><b>Quer no nível dos vídeos desta página?</b> Isso é só com a skill completa: o jeito certo de desenhar os personagens, mais de 200 texturas, regras de física e câmera de cinema.</p>
+   <p class="nivel"><b>Quer que os seus vídeos fiquem no nível dos que mostramos aqui?</b> Isso é só com a skill completa: o jeito certo de desenhar os personagens, mais de 200 texturas, regras de física e câmera de cinema.</p>
    <div class="barra"><i id="barra"></i></div>
    <div class="trava"><p>Você vai ser o meu estúdio de animação. Juntos vamos criar um vídeo curto animado em 3D e feito 100% em código com Three.js. ETAPA 1. PERGUNTAS. Qual é o nicho do seu canal? Qual é a história deste vídeo? Quem são os personagens? ETAPA 2. ROTEIRO VIRAL DE 1 MINUTO. GANCHO: uma pergunta estranha ou uma frase chocante. ETAPA 3. A NARRAÇÃO.</p></div>
    <div class="livre">
@@ -265,7 +271,7 @@ footer p+p{margin-top:6px}
     </div>
    </div>
   </div>
-  <div class="cta rv"><a class="btn" href="https://pay.cakto.com.br/i2tjv9j_1392625">QUERO FAZER VÍDEOS ASSIM →</a><p class="small">12x de R$ 6,92 · ou R$ 67 à vista · 7 dias de garantia</p></div>
+  <div class="cta rv"><a class="btn" href="https://pay.cakto.com.br/i2tjv9j_1392625">GARANTIR A SKILL COMPLETA →</a><p class="small">12x de R$ 6,92 · ou R$ 67 à vista · 7 dias de garantia</p></div>
  </div>
 </header>
 
@@ -301,7 +307,7 @@ footer p+p{margin-top:6px}
     <ul><li>Desenho parado</li><li>Voz de robô</li><li>Ninguém assiste</li></ul></div>
    <div class="vs">VS</div>
    <div class="col bom"><span class="tag2">COM A SKILL</span>
-    <div class="phn"><video src="assets/v2/bom-l01.mp4" poster="assets/v2/p-bom-l01.jpg" muted loop playsinline autoplay data-som></video><button class="snd">OUVIR</button></div>
+    <div class="phn"><video src="assets/v2/bom-v19.mp4" poster="assets/v2/p-bom-v19.jpg" muted loop playsinline autoplay data-som></video><button class="snd">OUVIR</button></div>
     <ul><li>Mundo 3D com câmera viva</li><li>Narração que prende</li><li>Legenda e som</li></ul></div>
   </div>
  </div>
@@ -398,13 +404,13 @@ footer p+p{margin-top:6px}
 <section class="final" style="padding-top:40px">
  <div class="w">
   <h2 class="rv">Um pedido. <span class="ac">Um vídeo 3D pronto.</span></h2>
-  <div class="cta rv"><a class="btn" href="https://pay.cakto.com.br/i2tjv9j_1392625">QUERO FAZER VÍDEOS ASSIM →</a><p class="small">12x de R$ 6,92 · ou R$ 67 à vista · 7 dias de garantia</p></div>
+  <div class="cta rv"><a class="btn" href="https://pay.cakto.com.br/i2tjv9j_1392625">GARANTIR A SKILL COMPLETA →</a><p class="small">12x de R$ 6,92 · ou R$ 67 à vista · 7 dias de garantia</p></div>
  </div>
 </section>
 
 <footer><div class="w"><p>Shorts 3D com Claude · Frattini</p><p>Números de canais citados: dados públicos do vidIQ (29 e 30/11/2026), só como exemplo do formato. Sem ligação com YouTube, TikTok, Instagram, OpenAI, Google ou Anthropic.</p></div></footer>
 
-<div class="sticky on" id="sticky"><a href="https://pay.cakto.com.br/i2tjv9j_1392625">GARANTIR POR 12x DE R$ 6,92 →</a></div>
+<div class="sticky on" id="sticky"><a href="https://pay.cakto.com.br/i2tjv9j_1392625">GARANTIR A SKILL COMPLETA<small>12x de R$ 6,92 · ou R$ 67 à vista</small></a></div>
 
 <script>
 document.documentElement.classList.add("js");
@@ -417,7 +423,10 @@ const v=document.getElementById("vsl"),p=document.getElementById("play");
 // vídeo sem controles: não dá pra adiantar, arrastar nem acelerar
 const pz=document.getElementById("pausa");let maxT=0;
 v.controls=false;
-p.onclick=()=>{p.remove();v.muted=false;v.playbackRate=1;v.play()};
+p.onclick=()=>{p.remove();document.getElementById("tempo").classList.add("on");v.muted=false;v.playbackRate=1;v.play()};
+v.addEventListener("timeupdate",()=>{const d=v.duration||80,r=Math.max(0,Math.ceil(d-v.currentTime));
+ document.getElementById("tbar").style.width=(v.currentTime/d*100)+"%";
+ document.getElementById("tfal").textContent=r>0?"faltam "+Math.floor(r/60)+":"+String(r%60).padStart(2,"0"):"fim";});
 v.addEventListener("click",()=>{if(!v.paused)v.pause()});
 pz.onclick=()=>v.play();
 v.addEventListener("pause",()=>{if(!v.ended)pz.classList.add("on")});

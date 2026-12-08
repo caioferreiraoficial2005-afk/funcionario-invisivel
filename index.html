@@ -53,9 +53,6 @@ nav a.in{font-family:'Archivo Black';font-size:14px;color:var(--ink);text-decora
 .grid .cel{width:calc(25% - 15px)}
 .cel{position:relative;aspect-ratio:9/16;border-radius:22px;overflow:hidden;background:#000;border:5px solid var(--ink);box-shadow:0 22px 50px rgba(20,17,16,.22)}
 .cel video{width:100%;height:100%;object-fit:cover}
-.longo{position:relative;max-width:960px;margin:46px auto 0;aspect-ratio:16/9;border-radius:22px;overflow:hidden;background:#000;border:6px solid var(--ink);box-shadow:0 26px 60px rgba(20,17,16,.25)}
-.longo video{width:100%;height:100%;object-fit:cover}
-.longo .pill{position:absolute;left:14px;top:14px;z-index:2;background:var(--ink);color:#fff;font-family:'Archivo Black';font-size:13px;letter-spacing:.5px;border-radius:999px;padding:7px 14px}
 
 .passos{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;max-width:1080px;margin:46px auto 0}
 .pk{background:#fff;border:2px solid var(--line);border-radius:20px;padding:26px}
@@ -96,7 +93,8 @@ nav a.in{font-family:'Archivo Black';font-size:14px;color:var(--ink);text-decora
 .prompt .a code{display:block;margin-top:10px;background:#fff;border:1px solid #e3dfd6;border-radius:12px;padding:12px 14px;font:14.5px/1.6 ui-monospace,Consolas,monospace}
 .prompt mark{background:#ffe27a;padding:0 3px}
 .covers{display:flex;flex-wrap:wrap;justify-content:center;gap:22px;max-width:1080px;margin:46px auto 0}
-.covers img{width:calc(14.28% - 19px);aspect-ratio:9/16;object-fit:cover;border-radius:18px;border:5px solid var(--ink);box-shadow:0 22px 50px rgba(20,17,16,.22);transition:transform .25s}
+.covers img{width:calc(25% - 17px);aspect-ratio:9/16;object-fit:cover;border-radius:18px;border:5px solid var(--ink);box-shadow:0 22px 50px rgba(20,17,16,.22);transition:transform .25s}
+.covers img:nth-child(n+13){display:none}
 .covers img:hover{transform:translateY(-8px) rotate(-1deg)}
 
 .cases{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-top:50px}
@@ -173,6 +171,8 @@ footer p+p{margin-top:6px}
 .gate .cad{flex:none;width:46px;height:46px;border-radius:12px;background:var(--soft);display:flex;align-items:center;justify-content:center;font-size:22px}
 .gate .tx{font-family:'Archivo Black';font-size:clamp(15px,1.8vw,19px);line-height:1.2}
 .gate .tx small{display:block;font-family:'Inter';font-weight:600;font-size:14px;color:var(--mut);margin-top:3px}
+.nivel{margin-top:12px;background:#fff8f4;border:2px solid #f3d5c9;border-radius:12px;padding:10px 14px;font-weight:600;font-size:14.5px;color:#3b3431}
+.nivel b{font-family:'Archivo Black';font-weight:400;color:var(--a)}
 .barra{height:12px;border-radius:999px;background:var(--soft);margin-top:14px;overflow:hidden}
 .barra i{display:block;height:100%;width:0;background:var(--a);border-radius:999px;transition:width .4s}
 .trava{position:relative;margin-top:16px;border-radius:14px;background:#FAF9F5;border:1px solid #e3dfd6;padding:16px 18px;height:150px;overflow:hidden}
@@ -209,11 +209,9 @@ footer p+p{margin-top:6px}
  .grid,.covers{gap:12px}
  .grid{gap:8px}
  .grid .cel{width:calc(33.33% - 6px);border-width:3px;border-radius:12px}
- .longo{border-width:4px;border-radius:16px;margin-top:30px}
- .longo .pill{font-size:11px;left:8px;top:8px;padding:5px 10px}
- .covers{gap:8px}
- .covers img{width:calc(33.33% - 6px);border-width:3px;border-radius:10px}
- .covers img:nth-child(n+13){display:none}
+ .covers{gap:12px}
+ .covers img{width:calc(50% - 6px);border-width:4px;border-radius:14px}
+ .covers img:nth-child(n+9){display:none}
  .mods{gap:12px}.mods figure{width:calc(50% - 6px)}.mods figcaption{font-size:13px}.mods figcaption small{font-size:12px}
  .passos,.pack,.cases{grid-template-columns:1fr}
  .pack .pk.main{grid-template-columns:1fr;text-align:center}
@@ -248,7 +246,8 @@ footer p+p{margin-top:6px}
    <button class="play" id="play" aria-label="Assistir"><i></i>ASSISTIR COM SOM · 1 MIN</button>
   </div>
   <div class="gate rv" id="gate">
-   <div class="lin"><div class="cad" id="cad"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#141110" stroke-width="2.4" stroke-linecap="round"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg></div><div class="tx" id="gtx">Assista até o final pra liberar o prompt grátis<small id="gsub">O prompt faz o seu Claude criar um vídeo 3D e te entregar em MP4.</small></div></div>
+   <div class="lin"><div class="cad" id="cad"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#141110" stroke-width="2.4" stroke-linecap="round"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg></div><div class="tx" id="gtx">Assista até o final pra liberar o prompt grátis<small id="gsub">Ele faz o seu Claude criar vídeos 3D simples e entregar em MP4.</small></div></div>
+   <p class="nivel"><b>Quer no nível dos vídeos desta página?</b> Isso é só com a skill completa: o jeito certo de desenhar os personagens, mais de 200 texturas, regras de física e câmera de cinema.</p>
    <div class="barra"><i id="barra"></i></div>
    <div class="trava"><p>Você vai ser o meu estúdio de animação. Juntos vamos criar um vídeo curto animado em 3D e feito 100% em código com Three.js. ETAPA 1. PERGUNTAS. Qual é o nicho do seu canal? Qual é a história deste vídeo? Quem são os personagens? ETAPA 2. ROTEIRO VIRAL DE 1 MINUTO. GANCHO: uma pergunta estranha ou uma frase chocante. ETAPA 3. A NARRAÇÃO.</p></div>
    <div class="livre">
@@ -272,10 +271,9 @@ footer p+p{margin-top:6px}
 
 <section style="padding-top:40px">
  <div class="w">
-  <span class="kick rv">Feitos com um pedido</span>
+  <span class="kick rv">Feitos com a skill completa</span>
   <h2 class="rv">Olha o que sai <span class="ac">de um prompt.</span></h2>
-  <div class="longo rv"><span class="pill">VÍDEO LONGO · 9 MIN · PRÉVIA</span><video src="assets/v2/l-l01.mp4" poster="assets/v2/p-l01.jpg" muted loop playsinline autoplay preload="metadata"></video></div>
-  <p class="sub2 rv">Do Short de 1 minuto ao vídeo de 9 minutos.</p>
+  <p class="sub2 rv">Todos esses vídeos saíram da skill Shorts 3D. O prompt grátis faz uma versão mais simples.</p>
   <div class="grid" id="grid"></div>
  </div>
 </section>
@@ -411,7 +409,7 @@ footer p+p{margin-top:6px}
 <script>
 document.documentElement.classList.add("js");
 const VS=[["v19","p-v19"],["mentir","c-mentir"],["v15","p-v15"],["perfume","c-perfume"],["v20","p-v20"],["dorme","c-dorme"],["v13","p-v13"],["porta","c-porta"],["v18","p-v18"],["falar","c-falar"],["v14","p-v14"],["arvore","c-arvore"]];
-const CV=["l01","v19","v15","v20","v13","v18","v14","mentir","perfume","dorme","porta","falar","arvore","relogio"];
+const CV=["l01","v19","v15","v20","v13","v18","v14","mentir","dorme","porta","falar","arvore","relogio","perfume"];
 const g=document.getElementById("grid"),cv=document.getElementById("covers");
 VS.forEach(([n,ps])=>g.insertAdjacentHTML("beforeend",`<div class="cel rv"><video src="assets/v2/l-${n}.mp4" poster="assets/v2/${ps}.jpg" muted loop playsinline autoplay preload="metadata"></video></div>`));
 CV.forEach(n=>cv.insertAdjacentHTML("beforeend",`<img src="assets/v2/c-${n}.jpg" alt="Capa de vídeo">`));

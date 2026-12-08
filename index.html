@@ -42,6 +42,11 @@ nav a.in{font-family:'Archivo Black';font-size:14px;color:var(--ink);text-decora
 .play{position:absolute;inset:0;border:0;background:rgba(20,17,16,.28);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;cursor:pointer;color:#fff;font:400 18px 'Archivo Black'}
 .play i{width:96px;height:96px;border-radius:50%;background:var(--a);display:flex;align-items:center;justify-content:center;animation:pulse 1.8s infinite}
 .play i:after{content:'';border-left:30px solid #fff;border-top:19px solid transparent;border-bottom:19px solid transparent;margin-left:8px}
+.pausa{position:absolute;inset:0;border:0;background:rgba(20,17,16,.45);display:none;flex-direction:column;align-items:center;justify-content:center;gap:12px;cursor:pointer;color:#fff;font:400 16px 'Archivo Black'}
+.pausa.on{display:flex}
+.pausa i{width:72px;height:72px;border-radius:50%;background:var(--a);display:flex;align-items:center;justify-content:center}
+.pausa i:after{content:'';border-left:24px solid #fff;border-top:15px solid transparent;border-bottom:15px solid transparent;margin-left:6px}
+.vsl video{cursor:pointer}
 @keyframes pulse{0%{box-shadow:0 0 0 0 rgba(217,119,87,.55)}70%{box-shadow:0 0 0 26px rgba(217,119,87,0)}100%{box-shadow:0 0 0 0 rgba(217,119,87,0)}}
 
 .grid{display:flex;flex-wrap:wrap;justify-content:center;gap:20px;max-width:1080px;margin:46px auto 0}
@@ -238,7 +243,8 @@ footer p+p{margin-top:6px}
   <p class="sub rv">Sem saber editar. Sem aparecer.</p>
   <div class="badge rv">PROMPT GRÁTIS <b>LIBERADO APÓS O VÍDEO</b></div>
   <div class="vsl rv">
-   <video id="vsl" src="assets/v2/vsl.mp4" poster="assets/v2/vsl-capa.jpg" playsinline preload="metadata"></video>
+   <video id="vsl" src="assets/v2/vsl.mp4" poster="assets/v2/vsl-capa.jpg" playsinline preload="metadata" disablepictureinpicture controlslist="nodownload noplaybackrate noremoteplayback"></video>
+   <button class="pausa" id="pausa" aria-label="Continuar"><i></i>TOQUE PRA CONTINUAR</button>
    <button class="play" id="play" aria-label="Assistir"><i></i>ASSISTIR COM SOM · 1 MIN</button>
   </div>
   <div class="gate rv" id="gate">
@@ -410,7 +416,16 @@ const g=document.getElementById("grid"),cv=document.getElementById("covers");
 VS.forEach(([n,ps])=>g.insertAdjacentHTML("beforeend",`<div class="cel rv"><video src="assets/v2/l-${n}.mp4" poster="assets/v2/${ps}.jpg" muted loop playsinline autoplay preload="metadata"></video></div>`));
 CV.forEach(n=>cv.insertAdjacentHTML("beforeend",`<img src="assets/v2/c-${n}.jpg" alt="Capa de vídeo">`));
 const v=document.getElementById("vsl"),p=document.getElementById("play");
-p.onclick=()=>{p.remove();v.controls=true;v.muted=false;v.play()};
+// vídeo sem controles: não dá pra adiantar, arrastar nem acelerar
+const pz=document.getElementById("pausa");let maxT=0;
+v.controls=false;
+p.onclick=()=>{p.remove();v.muted=false;v.playbackRate=1;v.play()};
+v.addEventListener("click",()=>{if(!v.paused)v.pause()});
+pz.onclick=()=>v.play();
+v.addEventListener("pause",()=>{if(!v.ended)pz.classList.add("on")});
+v.addEventListener("play",()=>pz.classList.remove("on"));
+v.addEventListener("ratechange",()=>{if(v.playbackRate!==1)v.playbackRate=1});
+v.addEventListener("seeking",()=>{if(v.currentTime>maxT+0.5)v.currentTime=maxT});
 // prompt grátis: libera depois de assistir o vídeo de verdade (pular pra frente não conta)
 const gate=document.getElementById("gate"),barra=document.getElementById("barra");
 let visto=0,ult=null,livre=false;
@@ -427,11 +442,12 @@ v.addEventListener("timeupdate",()=>{
  const t=v.currentTime;
  if(ult!==null&&!v.paused&&!v.seeking){const d=t-ult;if(d>0&&d<1.5)visto+=d}
  ult=t;
+ if(t>maxT&&t-maxT<1.5)maxT=t;
  const dur=v.duration||80,f=Math.min(1,visto/(dur*.95));
  barra.style.width=(f*100)+"%";
  if(f>=1)liberar();
 });
-v.addEventListener("seeking",()=>{ult=null});
+v.addEventListener("seeked",()=>{ult=v.currentTime});
 v.addEventListener("ended",()=>{if(visto>=(v.duration||80)*.9)liberar()});
 document.getElementById("copiar").onclick=async e=>{
  const t=document.getElementById("ptxt").textContent,b=e.currentTarget;

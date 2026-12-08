@@ -249,10 +249,10 @@ footer p+p{margin-top:6px}
   <p class="sub rv">Sem saber editar. Sem saber animar. Sem aparecer.</p>
   <div class="badge rv"><span style="white-space:nowrap">PROMPT GRÁTIS</span> <b>LIBERADO APÓS O VÍDEO</b></div>
   <div class="vsl rv">
-   <video id="vsl" src="assets/v2/vsl.mp4" poster="assets/v2/vsl-capa.jpg" playsinline preload="metadata" disablepictureinpicture controlslist="nodownload noplaybackrate noremoteplayback"></video>
+   <video id="vsl" src="assets/v2/vsl4.mp4" poster="assets/v2/vsl4-capa.jpg" playsinline preload="metadata" disablepictureinpicture controlslist="nodownload noplaybackrate noremoteplayback"></video>
    <div class="tempo" id="tempo"><i id="tbar"></i><span id="tfal"></span></div>
    <button class="pausa" id="pausa" aria-label="Continuar"><i></i>TOQUE PRA CONTINUAR</button>
-   <button class="play" id="play" aria-label="Assistir"><i></i>ASSISTIR COM SOM · 1 MIN</button>
+   <button class="play" id="play" aria-label="Assistir"><i></i>ASSISTIR COM SOM · 1 MIN E MEIO</button>
   </div>
   <div class="gate rv" id="gate">
    <div class="lin"><div class="cad" id="cad"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#141110" stroke-width="2.4" stroke-linecap="round"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg></div><div class="tx" id="gtx">Assista até o final pra liberar o prompt grátis<small id="gsub">Ele faz o seu Claude criar vídeos 3D simples e entregar em MP4.</small></div></div>
@@ -430,7 +430,7 @@ const v=document.getElementById("vsl"),p=document.getElementById("play");
 const pz=document.getElementById("pausa");let maxT=0;
 v.controls=false;
 p.onclick=()=>{p.remove();document.getElementById("tempo").classList.add("on");v.muted=false;v.playbackRate=1;v.play()};
-v.addEventListener("timeupdate",()=>{const d=v.duration||80,r=Math.max(0,Math.ceil(d-v.currentTime));
+v.addEventListener("timeupdate",()=>{const d=v.duration||86,r=Math.max(0,Math.ceil(d-v.currentTime));
  document.getElementById("tbar").style.width=(v.currentTime/d*100)+"%";
  document.getElementById("tfal").textContent=r>0?"faltam "+Math.floor(r/60)+":"+String(r%60).padStart(2,"0"):"fim";});
 v.addEventListener("click",()=>{if(!v.paused)v.pause()});
@@ -456,12 +456,12 @@ v.addEventListener("timeupdate",()=>{
  if(ult!==null&&!v.paused&&!v.seeking){const d=t-ult;if(d>0&&d<1.5)visto+=d}
  ult=t;
  if(t>maxT&&t-maxT<1.5)maxT=t;
- const dur=v.duration||80,f=Math.min(1,visto/(dur*.95));
+ const dur=v.duration||86,f=Math.min(1,visto/(dur*.95));
  barra.style.width=(f*100)+"%";
  if(f>=1)liberar();
 });
 v.addEventListener("seeked",()=>{ult=v.currentTime});
-v.addEventListener("ended",()=>{if(visto>=(v.duration||80)*.9)liberar()});
+v.addEventListener("ended",()=>{if(visto>=(v.duration||86)*.9)liberar()});
 document.getElementById("copiar").onclick=async e=>{
  const t=document.getElementById("ptxt").textContent,b=e.currentTarget;
  try{await navigator.clipboard.writeText(t)}catch(_){const a=document.createElement("textarea");a.value=t;document.body.appendChild(a);a.select();document.execCommand("copy");a.remove()}
